@@ -6,10 +6,10 @@ import third from "../assets/mdq-entrenamiento-mar.jpg.asset.json";
 import fourth from "../assets/mdq-abrazo-agua.jpg.asset.json";
 
 export const mdqSlides = [
-  { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624, desktopPosition: "center 25%", mobilePosition: "52% center" },
-  { image: second.url, alt: "Comunidad de aguas abiertas reunida en la playa", width: 1920, height: 1280, desktopPosition: "center 25%", mobilePosition: "50% center" },
-  { image: third.url, alt: "Entrenamiento de aguas abiertas con tabla de seguridad", width: 1132, height: 643, desktopPosition: "center top", mobilePosition: "46% center" },
-  { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635, desktopPosition: "center top", mobilePosition: "43% center" },
+  { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624, desktopPosition: "center center", mobilePosition: "52% center" },
+  { image: second.url, alt: "Comunidad de aguas abiertas reunida en la playa", width: 1920, height: 1280, desktopPosition: "center 60%", mobilePosition: "50% center" },
+  { image: third.url, alt: "Entrenamiento de aguas abiertas con tabla de seguridad", width: 1132, height: 643, desktopPosition: "center center", mobilePosition: "46% center" },
+  { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635, desktopPosition: "center center", mobilePosition: "43% center" },
 ];
 
 export function MdqCarousel() {
