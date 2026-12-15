@@ -273,6 +273,11 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .info-page h2 { font-size: 30px; font-weight: 700; margin: 30px 0 18px; }
 .info-page .paint-stroke { margin-left: 0; }
 .info-page p:not(.eyebrow) { font-size: 20px; line-height: 1.6; max-width: 780px; margin-block: 24px; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 430px); gap: 62px; align-items: start; }
+.about-copy { min-width: 0; }
+.about-photo { margin: 0; }
+.about-photo img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: var(--button-shadow); }
+@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 34px; } .about-photo { max-width: 560px; } }
 .detail-hero { height: calc(380px + var(--header-height)); position: relative; color: var(--on-ocean); }
 .detail-copy { position: relative; padding-top: calc(38px + var(--header-height)); }
 .back-link { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 50px; font-size: 14px; }
