@@ -226,15 +226,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .slide-dots { position: absolute; bottom: 22px; left: 0; right: 0; display: flex; justify-content: center; gap: 13px; }
 .slide-dots button { padding: 0; width: 14px; height: 14px; border-radius: 50%; background: var(--on-ocean); opacity: .5; border: 0; }
 .slide-dots button[aria-pressed=true] { opacity: 1; }
-.benefits { background: var(--background); padding: 15px 0 20px; }
-.benefits-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
-.benefit { position: relative; text-align: center; display: flex; flex-direction: column; align-items: center; }
-.benefit:not(:last-child)::after { content: ''; position: absolute; right: 0; top: 18px; bottom: 6px; width: 1px; background: var(--border); }
-.benefit h3 { font-size: 16px; font-weight: 750; margin: 7px 0 3px; letter-spacing: -.5px; }
-.benefit p { margin: 0; font-size: 14px; line-height: 1.25; }
 .proposals-section { padding: 30px 0 31px; background: linear-gradient(var(--muted), var(--background) 125px); }
 .section-heading { text-align: center; margin-bottom: 28px; }
-.section-heading .eyebrow { font-size: 12px; }
 .section-heading h2 { font-size: 36px; font-weight: 750; margin: 11px 0 0; letter-spacing: -1.5px; line-height: 1.2; }
 .proposal-list { display: flex; flex-direction: column; gap: 10px; }
 .proposal-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 13px; height: 214px; color: var(--on-ocean); }
@@ -295,8 +288,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
  .main-nav { display: none; } .main-nav.is-open { position: absolute; z-index: 40; display: flex; flex-direction: column; align-items: stretch; gap: 0; left: 0; right: 0; top: 100%; background: var(--ocean-deep); padding: 12px 24px; font-size: 15px; box-shadow: var(--button-shadow); } .main-nav a { padding: 14px 0; } .main-nav::before { display: none; }
  .summer-hero { height: calc(456px + var(--header-height)); } .summer-hero .scene-image { object-position: 63% center; } .hero-copy { padding: calc(48px + var(--header-height)) 20px 0; } .hero-copy .eyebrow { font-size: 9px; letter-spacing: 2px; gap: 9px; } .eyebrow span { width: 32px; } .hero-copy h1 { font-size: clamp(36px, 9.2vw, 56px); letter-spacing: -1.4px; line-height: 1.05; margin-top: 23px; } .hero-stroke { width: 170px; margin-left: 90px; margin-bottom: 27px; } .hero-description { font-size: 14px; line-height: 1.4; } .primary-button { font-size: 13px; padding: 12px 19px; }
  .slide-arrow { width: 28px; height: 28px; top: 47%; } .slide-arrow svg { width: 19px; } .summer-hero .slide-arrow { top: 82%; } .previous { left: 7px; } .next { right: 7px; }
- .benefits { padding-block: 22px; } .benefits-grid { grid-template-columns: 1fr 1fr; gap: 24px 0; } .benefit svg { width: 35px; height: 35px; } .benefit h3 { font-size: 13px; } .benefit p { font-size: 12px; } .benefit:nth-child(2)::after { display: none; }
- .proposals-section { padding-top: 28px; padding-bottom: 27px; } .section-heading .eyebrow { font-size: 9px; letter-spacing: 3px; } .section-heading h2 { font-size: 27px; letter-spacing: -1px; max-width: 340px; margin-inline: auto; } .section-heading { margin-bottom: 24px; }
+ .proposals-section { padding-top: 28px; padding-bottom: 27px; } .section-heading h2 { font-size: 27px; letter-spacing: -1px; max-width: 340px; margin-inline: auto; } .section-heading { margin-bottom: 24px; }
  .proposal-card, .proposal-0, .proposal-2 { height: 230px; border-radius: 10px; } .proposal-card .scene-image { object-position: 65% center; } .card-shade { background: linear-gradient(90deg, oklch(0.18 0.05 220 / .91), oklch(0.2 0.04 220 / .55) 60%, transparent); } .proposal-icon { left: 17px; top: 23px; width: 30px; height: 30px; } .proposal-copy { padding: 23px 12px 0 60px; } .proposal-copy h3 { font-size: 27px; margin-bottom: 12px; } .proposal-copy p { font-size: 13px; line-height: 1.4; margin-bottom: 17px; } .month-label { font-size: 12px; } .outline-button { font-size: 12px; }
  .contact-strip { padding-block: 35px 30px; } .contact-inner { flex-wrap: wrap; gap: 18px 16px; justify-content: center; } .contact-copy { flex: 1; padding-left: 18px; } .contact-copy h2 { font-size: 21px; } .contact-copy p { font-size: 13px; line-height: 1.4; } .contact-button { margin-top: 3px; font-size: 13px; }
  .site-footer { padding-block: 26px; } .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 18px; } .footer-brand { min-height: 116px; padding-left: 9px; } .footer-brand img { width: 112px; height: 90px; } .footer-sections { border: 0; min-height: 116px; padding-left: 0; } .footer-contact { grid-column: 1 / 3; } .footer-contact > a { font-size: 13px; } .copyright { font-size: 10px; line-height: 1.5; margin-right: 42px; margin-top: 23px; } .floating-whatsapp { width: 54px; height: 54px; right: 16px; bottom: 16px; }
