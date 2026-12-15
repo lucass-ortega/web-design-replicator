@@ -275,6 +275,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .detail-copy { position: relative; padding-top: calc(38px + var(--header-height)); }
 .back-link { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 50px; font-size: 14px; }
 .detail-copy h1 { font-size: clamp(38px, 5vw, 64px); font-weight: 750; letter-spacing: -2px; margin: 16px 0 20px; }
+.info-page.angra-content { padding-top: 42px; }
+.angra-content h2 { margin-top: 0; }
+.angra-content .adventure-subtitle { font-weight: 650; margin-top: 0; }
 @media (min-width: 1440px) { .summer-hero { height: calc(490px + var(--header-height)); } .hero-copy { padding-top: calc(70px + var(--header-height)); } }
 @media (max-width: 1100px) {
  .page-width { width: calc(100% - 64px); } .header-inner { gap: 20px; } .brand-link { width: 145px; } .main-nav { gap: 15px; font-size: 12px; } .main-nav::before { left: -15px; }

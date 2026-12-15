@@ -3,7 +3,19 @@ import brasil from "../assets/brasil.png.asset.json";
 import mdq from "../assets/mar-del-plata.png.asset.json";
 import type { ReactNode } from "react";
 
-export const adventureDetails: Record<string, { title: string; description: string; content: ReactNode }> = {
+export const adventureDetails: Record<string, { title: string; subtitle?: string; description: string; content: ReactNode }> = {
+  "brasil-2027": {
+    title: "ANGRA 2027 | Una experiencia a todo nado",
+    subtitle: "29 de noviembre al 4 de diciembre",
+    description: "Seis días de nado en Angra dos Reis, del 29 de noviembre al 4 de diciembre de 2027, con bautismo de buceo, alojamiento, comidas y traslados incluidos.",
+    content: <>
+      <p>Hay lugares que parecen hechos para perderse en el mar y experiencias que merecen vivirse en compañía.</p>
+      <p>Te invitamos a descubrir Angra dos Reis durante seis días de aventura, exploración y conexión con el agua. Un paraíso de islas, playas y aguas cristalinas que vamos a recorrer nadando, descubriendo también el mundo submarino con un bautismo de buceo.</p>
+      <p>Una experiencia pensada para disfrutar sin preocupaciones: alojamiento, comidas y traslados incluidos pero, sobre todo, muchas oportunidades para compartir nuestra pasión por el mar, conocer nuevos rincones y crear recuerdos junto a una comunidad que siente y vive las aguas abiertas.</p>
+      <p>Seis días de nado. Todo el mar. Una misma pasión.</p>
+      <p>💙 Angra nos espera en 2027. ¿Venís a vivirlo?</p>
+    </>,
+  },
   "verano-argentina": {
     title: "¡Este verano nos encontramos en el mar!",
     description: "Clases de aguas abiertas todas las mañanas durante enero y febrero en La Caleta, Mar Chiquita, con acompañamiento y seguridad.",
