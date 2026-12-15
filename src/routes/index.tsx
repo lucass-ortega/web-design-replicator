@@ -10,7 +10,7 @@ import { ContactStrip } from "../components/site-shell";
 // project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({ meta: [{ title: "A La Deriva Viajes | Próximas aventuras costeras" }, { name: "description", content: "Viví el verano con A La Deriva. Descubrí viajes grupales por Argentina, Brasil y travesías en Mar del Plata." }, { property: "og:title", content: "A La Deriva Viajes | Próximas aventuras costeras" }, { property: "og:description", content: "Viajes, travesías y experiencias en Argentina y Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "A La Deriva Viajes | Próximas aventuras costeras" }, { name: "description", content: "Viví la experiencia A La Deriva. Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:title", content: "A La Deriva Viajes | Próximas aventuras costeras" }, { property: "og:description", content: "Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
 });
 
 // IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
@@ -30,10 +30,9 @@ function Index() {
         <img className="scene-image" src={slide === 0 ? sunset.url : proposals[1]!.image} alt="Playa y océano al atardecer" width={2160} height={720} fetchPriority="high" />
         <div className="hero-shade" />
         <div className="hero-copy page-width">
-          <p className="eyebrow">VIAJES · TRAVESÍAS · EXPERIENCIAS <span /></p>
-          <h1>{slide === 0 ? <>Viví el verano<br />con A La Deriva</> : <>Tu próxima aventura<br />empieza en Brasil</>}</h1>
+          <h1>Viví la experiencia<br />A La Deriva</h1>
           <div className="paint-stroke hero-stroke" />
-          <p className="hero-description">Salidas grupales, travesías y escapadas<br />a los mejores destinos de Argentina y Brasil.</p>
+          <p className="hero-description">Travesías y salidas grupales de aguas abiertas<br />a los mejores destinos de Argentina y Brasil</p>
           <a className="pill-button primary-button" href="#propuestas">Ver próximas actividades <ArrowRight size={20} /></a>
         </div>
         {ready && <><button className="slide-arrow previous" aria-label="Anterior imagen" onClick={() => setSlide(slide === 0 ? 1 : 0)}><ChevronLeft /></button><button className="slide-arrow next" aria-label="Siguiente imagen" onClick={() => setSlide(slide === 0 ? 1 : 0)}><ChevronRight /></button></>}
