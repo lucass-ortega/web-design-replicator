@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import first from "../assets/mdq-nado-grupal.jpg.asset.json";
 import second from "../assets/mdq-comunidad-playa.jpg.asset.json";
@@ -6,10 +6,10 @@ import third from "../assets/mdq-entrenamiento-mar.jpg.asset.json";
 import fourth from "../assets/mdq-abrazo-agua.jpg.asset.json";
 
 export const mdqSlides = [
-  { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624 },
-  { image: second.url, alt: "Comunidad de aguas abiertas reunida en la playa", width: 1920, height: 1280 },
-  { image: third.url, alt: "Entrenamiento de aguas abiertas con tabla de seguridad", width: 1132, height: 643 },
-  { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635 },
+  { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624, desktopPosition: "center 25%", mobilePosition: "52% center" },
+  { image: second.url, alt: "Comunidad de aguas abiertas reunida en la playa", width: 1920, height: 1280, desktopPosition: "center 25%", mobilePosition: "50% center" },
+  { image: third.url, alt: "Entrenamiento de aguas abiertas con tabla de seguridad", width: 1132, height: 643, desktopPosition: "center top", mobilePosition: "46% center" },
+  { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635, desktopPosition: "center top", mobilePosition: "43% center" },
 ];
 
 export function MdqCarousel() {
@@ -33,7 +33,7 @@ export function MdqCarousel() {
   }
   return <>
     <div className="mdq-carousel-images" aria-label="Fotos de Travesías en MDQ">
-      {mdqSlides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
+      {mdqSlides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} style={{ "--slide-position": slide.desktopPosition, "--slide-mobile-position": slide.mobilePosition } as CSSProperties} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
     </div>
     <div className="mdq-carousel-controls">
       <button type="button" aria-label="Foto anterior" onClick={() => select(index - 1)}><ChevronLeft size={20} /></button>

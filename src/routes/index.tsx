@@ -1,10 +1,15 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight, Palmtree, Sun, Waves } from "lucide-react";
 import sunset from "../assets/sunset.png.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip } from "../components/site-shell";
+
+const homeSlidePositions = [
+  { desktop: "center center", mobile: "63% center" },
+  { desktop: "center center", mobile: "72% center" },
+];
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
@@ -18,10 +23,11 @@ function Index() {
   const [slide, setSlide] = useState(0);
   const [ready, setReady] = useState(false);
   useEffect(() => setReady(true), []);
+  const framing = homeSlidePositions[slide] ?? homeSlidePositions[0]!;
   return (
     <main>
       <section className="summer-hero" aria-label="Próximas aventuras">
-        <img className="scene-image" src={slide === 0 ? sunset.url : proposals[1]!.image} alt="Playa y océano al atardecer" width={2160} height={720} fetchPriority="high" />
+        <img className="scene-image carousel-framed-image" style={{ "--slide-position": framing.desktop, "--slide-mobile-position": framing.mobile } as CSSProperties} src={slide === 0 ? sunset.url : proposals[1]!.image} alt="Playa y océano al atardecer" width={2160} height={720} fetchPriority="high" />
         <div className="hero-shade" />
         <div className="hero-copy page-width">
           <h1>Viví la experiencia<br />A La Deriva</h1>

@@ -1,4 +1,5 @@
 # Trabajo actual
+- [x] Revisar cada diapositiva de MDQ e inicio y ajustar el encuadre en computadora y celular.
 - [x] Recrear la página de la referencia y adaptarla a celulares.
 - [x] Comprobar las interacciones y la presentación.
 - [x] Conectar todos los botones de WhatsApp al número indicado por Lucas.
