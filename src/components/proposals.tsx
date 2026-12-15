@@ -16,6 +16,17 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
       <p>💙 Angra nos espera en 2027. ¿Venís a vivirlo?</p>
     </>,
   },
+  "travesias-mdq": {
+    title: "MAR DEL PLATA | TRIPS DE AGUAS ABIERTAS",
+    subtitle: "Vos traés el grupo. Nosotros hacemos que la experiencia suceda",
+    description: "Trips de aguas abiertas en Mar del Plata durante todo el año para grupos, con operativos de seguridad, entrenamientos guiados, alojamiento y logística.",
+    content: <>
+      <p>¿Sos profe de natación, entrenador o referente de un grupo? Te proponemos compartir un fin de semana diferente en el mar.</p>
+      <p>Organizamos trips durante todo el año y nos ocupamos de preparar cada detalle: operativos de seguridad, entrenamientos guiados en aguas abiertas, alojamiento y logística, para que vos y tu grupo solo tengan que disfrutar de la experiencia.</p>
+      <p>Una oportunidad para salir de la rutina, fortalecer los vínculos y llevar la pasión por la natación a las aguas abiertas.</p>
+      <p>¿Traés a tu grupo? ¡El mar nos espera!</p>
+    </>,
+  },
   "verano-argentina": {
     title: "¡Este verano nos encontramos en el mar!",
     description: "Clases de aguas abiertas todas las mañanas durante enero y febrero en La Caleta, Mar Chiquita, con acompañamiento y seguridad.",
