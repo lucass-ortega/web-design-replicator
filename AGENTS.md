@@ -33,3 +33,4 @@ use the editor.
 - Keep the shared travel header, footer and WhatsApp link in `src/components/site-shell.tsx` so contact and navigation stay consistent across pages.
 - Keep the three travel proposals in `src/components/proposals.tsx`; detail routes reuse this content without inventing dates, prices or itineraries.
 - Use semantic coastal design tokens in `src/styles.css` and CDN asset pointers for photographic media to preserve the reference identity.
+- Keep the Mercadito catalog and product-specific WhatsApp enquiries in its route; do not add prices or checkout without business instructions.
