@@ -1,0 +1,5 @@
+import { createFileRoute } from "@tanstack/react-router";
+import { ContactStrip, whatsappUrl } from "../components/site-shell";
+import { ArrowRight } from "lucide-react";
+export const Route = createFileRoute("/mercadito")({ head: () => ({ meta: [{ title: "Mercadito | A La Deriva Viajes" }, { name: "description", content: "Consultá las novedades del Mercadito de A La Deriva." }, { property: "og:title", content: "Mercadito | A La Deriva Viajes" }, { property: "og:description", content: "Novedades de A La Deriva Viajes." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }), component: Market });
+function Market() { return <main><section className="info-page page-width"><p className="eyebrow">A LA DERIVA · VIAJES</p><h1>Mercadito</h1><div className="paint-stroke" /><p>Estamos preparando este espacio. Escribinos para consultar las novedades y los productos disponibles.</p><a className="pill-button primary-button" href={whatsappUrl} target="_blank" rel="noreferrer">Consultar novedades <ArrowRight size={20} /></a></section><ContactStrip /></main>; }

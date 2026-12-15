@@ -1,0 +1,13 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { proposals } from "../components/proposals";
+import { ContactStrip, whatsappUrl, WhatsAppIcon } from "../components/site-shell";
+
+export const Route = createFileRoute("/aventuras/$destino")({
+  loader: ({ params }) => { const proposal = proposals.find(p => p.slug === params.destino); if (!proposal) throw notFound(); return { title: proposal.title, image: proposal.image, alt: proposal.alt, month: proposal.month }; },
+  head: ({ loaderData }) => ({ meta: [{ title: `${loaderData?.title ?? "Aventuras"} | A La Deriva Viajes` }, { name: "description", content: "Conocé nuestras propuestas y planificá tu próxima aventura con A La Deriva." }, { property: "og:title", content: `${loaderData?.title ?? "Aventuras"} | A La Deriva Viajes` }, { property: "og:description", content: "Viajes grupales y experiencias costeras." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  component: Adventure,
+  notFoundComponent: () => <div className="info-page page-width"><h1>No encontramos esta aventura</h1><Link to="/">Volver al inicio</Link></div>,
+  errorComponent: () => <div className="info-page page-width"><h1>No pudimos cargar esta aventura</h1><Link to="/">Volver al inicio</Link></div>,
+});
+function Adventure() { const data = Route.useLoaderData(); const proposal = proposals.find(p => p.title === data.title); return <main><section className="detail-hero"><img className="scene-image" src={data.image} alt={data.alt} width={2160} height={720} fetchPriority="high" /><div className="hero-shade" /><div className="page-width detail-copy"><Link to="/" className="back-link"><ArrowLeft size={18} /> Volver al inicio</Link><p className="eyebrow">VIAJES · TRAVESÍAS · EXPERIENCIAS</p><h1>{data.title}</h1>{data.month && <span className="month-label">{data.month}</span>}</div></section><section className="info-page page-width"><h2>Tu próxima aventura empieza acá</h2><p>{proposal?.description}</p><p>Consultanos para conocer las próximas salidas, el itinerario y la disponibilidad.</p><a className="pill-button primary-button" href={whatsappUrl + encodeURIComponent(` Me interesa ${data.title}.`)} target="_blank" rel="noreferrer"><WhatsAppIcon /> Consultar por este viaje <ArrowRight size={20} /></a></section><ContactStrip /></main>; }
