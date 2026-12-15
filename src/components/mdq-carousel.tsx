@@ -1,0 +1,45 @@
+import { useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
+import first from "../assets/mdq-nado-grupal.jpg.asset.json";
+import second from "../assets/mdq-comunidad-playa.jpg.asset.json";
+import third from "../assets/mdq-entrenamiento-mar.jpg.asset.json";
+import fourth from "../assets/mdq-abrazo-agua.jpg.asset.json";
+
+export const mdqSlides = [
+  { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624 },
+  { image: second.url, alt: "Comunidad de aguas abiertas reunida en la playa", width: 1920, height: 1280 },
+  { image: third.url, alt: "Entrenamiento de aguas abiertas con tabla de seguridad", width: 1132, height: 643 },
+  { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635 },
+];
+
+export function MdqCarousel() {
+  const [index, setIndex] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setPlaying(!motion.matches);
+    const onChange = () => { if (motion.matches) setPlaying(false); };
+    motion.addEventListener("change", onChange);
+    return () => motion.removeEventListener("change", onChange);
+  }, []);
+  useEffect(() => {
+    if (!playing) return;
+    const timer = window.setInterval(() => setIndex((current) => (current + 1) % mdqSlides.length), 5000);
+    return () => window.clearInterval(timer);
+  }, [playing]);
+  function select(next: number) {
+    setPlaying(false);
+    setIndex((next + mdqSlides.length) % mdqSlides.length);
+  }
+  return <>
+    <div className="mdq-carousel-images" aria-label="Fotos de Travesías en MDQ">
+      {mdqSlides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
+    </div>
+    <div className="mdq-carousel-controls">
+      <button type="button" aria-label="Foto anterior" onClick={() => select(index - 1)}><ChevronLeft size={20} /></button>
+      <div className="mdq-carousel-dots">{mdqSlides.map((slide, slideIndex) => <button type="button" key={slide.image} aria-label={`Mostrar foto ${slideIndex + 1}`} aria-pressed={index === slideIndex} onClick={() => select(slideIndex)} />)}</div>
+      <button type="button" aria-label="Foto siguiente" onClick={() => select(index + 1)}><ChevronRight size={20} /></button>
+      <button type="button" className="mdq-carousel-play" onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={18} /> : <Play size={18} />}{playing ? "Pausar" : "Reproducir"}</button>
+    </div>
+  </>;
+}

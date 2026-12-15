@@ -317,6 +317,17 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 }
 @media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; gap: 34px; } .about-photo { max-width: 560px; } }
 .detail-hero { height: calc(380px + var(--header-height)); position: relative; color: var(--on-ocean); }
+.mdq-carousel-images { position: absolute; inset: 0; overflow: hidden; }
+.mdq-carousel-image { opacity: 0; transition: opacity .7s ease; object-position: center 58%; }
+.mdq-carousel-image.is-active { opacity: 1; }
+.mdq-carousel-controls { position: absolute; z-index: 3; bottom: 18px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-radius: 40px; background: var(--ocean-deep); color: var(--on-ocean); }
+.mdq-carousel-controls button { display: flex; align-items: center; justify-content: center; border: 0; background: transparent; color: inherit; min-width: 36px; min-height: 36px; border-radius: 30px; }
+.mdq-carousel-controls button:hover { background: var(--ocean-blue); }
+.mdq-carousel-dots { display: flex; gap: 2px; }
+.mdq-carousel-dots button { min-width: 24px; position: relative; }
+.mdq-carousel-dots button::after { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--on-ocean); opacity: .4; }
+.mdq-carousel-dots button[aria-pressed=true]::after { opacity: 1; background: var(--sea-glow); }
+.mdq-carousel-controls .mdq-carousel-play { gap: 5px; padding-inline: 9px; font-size: 12px; }
 .detail-copy { position: relative; padding-top: calc(38px + var(--header-height)); }
 .back-link { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 50px; font-size: 14px; }
 .detail-copy h1 { font-size: clamp(38px, 5vw, 64px); font-weight: 750; letter-spacing: -2px; margin: 16px 0 20px; }

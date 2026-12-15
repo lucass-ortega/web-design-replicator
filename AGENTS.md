@@ -34,3 +34,4 @@ use the editor.
 - Keep the three travel proposals in `src/components/proposals.tsx`; detail routes reuse this content without inventing dates, prices or itineraries.
 - Use semantic coastal design tokens in `src/styles.css` and CDN asset pointers for photographic media to preserve the reference identity.
 - Keep the Mercadito catalog and product-specific WhatsApp enquiries in its route; do not add prices or checkout without business instructions.
+- Isolate the MDQ photo carousel in `src/components/mdq-carousel.tsx`; manual navigation pauses playback and reduced-motion visitors start paused.
