@@ -1,6 +1,6 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { ArrowRight, Facebook, Instagram, Mail, Menu, Waves, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import brand from "../assets/brand-logo-oficial.png.asset.json";
 import mdq from "../assets/mar-del-plata.png.asset.json";
 
@@ -9,7 +9,17 @@ export function WhatsAppIcon({ size = 24 }: { size?: number }) { return <svg wid
 function Navigation({ onNavigate }: { onNavigate: () => void }) { return <><Link to="/quienes-somos" onClick={onNavigate}>¿Quiénes somos?</Link><Link to="/aventuras/$destino" params={{ destino: "verano-argentina" }} onClick={onNavigate}>Verano del 2027 Argentina</Link><Link to="/aventuras/$destino" params={{ destino: "brasil-2027" }} onClick={onNavigate}>Brasil 2027</Link><Link to="/aventuras/$destino" params={{ destino: "travesias-mdq" }} onClick={onNavigate}>Travesías en MDQ</Link><Link to="/mercadito" onClick={onNavigate}>Mercadito</Link></>; }
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
-  return <header className="site-header"><div className="page-width header-inner"><Link to="/" className="brand-link" aria-label="A La Deriva Viajes — Inicio"><img src={brand.url} width={142} height={87} alt="A La Deriva Viajes" /></Link><div className="header-right"><div className="social-top"><span title="Facebook — enlace pendiente"><Facebook size={19} aria-hidden="true" /></span><span title="Instagram — enlace pendiente"><Instagram size={19} aria-hidden="true" /></span><span className="social-divider" /><a href="mailto:info@aladerivaviajes.com"><Mail size={21} /> info@aladerivaviajes.com</a></div><nav className={open ? "main-nav is-open" : "main-nav"} aria-label="Navegación principal"><Navigation onNavigate={() => setOpen(false)} /></nav></div><button className="menu-toggle" aria-label={open ? "Cerrar menú" : "Abrir menú"} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div></header>;
+  const [scrolled, setScrolled] = useState(false);
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const overPhoto = pathname === "/" || pathname.startsWith("/aventuras/");
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  const transparent = overPhoto && !scrolled && !open;
+  return <header className={transparent ? "site-header is-transparent" : "site-header"}><div className="page-width header-inner"><Link to="/" className="brand-link" aria-label="A La Deriva Viajes — Inicio"><img src={brand.url} width={142} height={87} alt="A La Deriva Viajes" /></Link><div className="header-right"><div className="social-top"><span title="Facebook — enlace pendiente"><Facebook size={19} aria-hidden="true" /></span><span title="Instagram — enlace pendiente"><Instagram size={19} aria-hidden="true" /></span><span className="social-divider" /><a href="mailto:info@aladerivaviajes.com"><Mail size={21} /> info@aladerivaviajes.com</a></div><nav className={open ? "main-nav is-open" : "main-nav"} aria-label="Navegación principal"><Navigation onNavigate={() => setOpen(false)} /></nav></div><button className="menu-toggle" aria-label={open ? "Cerrar menú" : "Abrir menú"} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button></div></header>;
 }
 export function ContactStrip() { return <section className="contact-strip"><img src={mdq.url} width={2160} height={720} loading="lazy" alt="" /><div className="page-width contact-inner"><Waves size={68} strokeWidth={1} /><div className="contact-copy"><h2>¿Listo para tu próxima aventura?</h2><p>Escribinos y empezá a planificar tu viaje.</p></div><a className="pill-button contact-button" href={whatsappUrl} target="_blank" rel="noreferrer"><WhatsAppIcon size={29} /> Contactanos por WhatsApp <ArrowRight size={20} /></a></div></section>; }
 export function SiteFooter() { return <footer className="site-footer"><div className="page-width"><div className="footer-grid"><Link to="/" className="footer-brand" aria-label="A La Deriva Viajes — Inicio"><img src={brand.url} width={142} height={87} alt="A La Deriva Viajes" /></Link><div className="footer-sections"><h3>Secciones</h3><nav aria-label="Secciones del sitio"><Navigation onNavigate={() => {}} /></nav></div><div className="footer-contact"><h3>Contacto</h3><a href="mailto:info@aladerivaviajes.com"><Mail size={20} /> info@aladerivaviajes.com</a><div className="footer-social"><span title="Instagram — enlace pendiente"><Instagram aria-hidden="true" /></span><span title="Facebook — enlace pendiente"><Facebook aria-hidden="true" /></span></div></div><Waves className="footer-wave" size={95} strokeWidth={0.8} /></div><p className="copyright">© 2026 A La Deriva Viajes. Todos los derechos reservados.</p></div><a className="floating-whatsapp" href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Abrir WhatsApp"><WhatsAppIcon size={34} /></a></footer>; }
