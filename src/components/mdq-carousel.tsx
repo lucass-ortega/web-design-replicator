@@ -12,7 +12,7 @@ export const mdqSlides = [
   { image: fourth.url, alt: "Nadadores compartiendo un abrazo en el mar", width: 1114, height: 635, desktopPosition: "center center", mobilePosition: "43% center" },
 ];
 
-export function MdqCarousel() {
+export function MdqCarousel({ slides = mdqSlides, label = "Fotos de Travesías en MDQ" }: { slides?: typeof mdqSlides; label?: string }) {
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
   useEffect(() => {
@@ -24,20 +24,20 @@ export function MdqCarousel() {
   }, []);
   useEffect(() => {
     if (!playing) return;
-    const timer = window.setInterval(() => setIndex((current) => (current + 1) % mdqSlides.length), 5000);
+    const timer = window.setInterval(() => setIndex((current) => (current + 1) % slides.length), 5000);
     return () => window.clearInterval(timer);
-  }, [playing]);
+  }, [playing, slides.length]);
   function select(next: number) {
     setPlaying(false);
-    setIndex((next + mdqSlides.length) % mdqSlides.length);
+    setIndex((next + slides.length) % slides.length);
   }
   return <>
-    <div className="mdq-carousel-images" aria-label="Fotos de Travesías en MDQ">
-      {mdqSlides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} style={{ "--slide-position": slide.desktopPosition, "--slide-mobile-position": slide.mobilePosition } as CSSProperties} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
+    <div className="mdq-carousel-images" aria-label={label}>
+      {slides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} style={{ "--slide-position": slide.desktopPosition, "--slide-mobile-position": slide.mobilePosition } as CSSProperties} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
     </div>
     <div className="mdq-carousel-controls">
       <button type="button" aria-label="Foto anterior" onClick={() => select(index - 1)}><ChevronLeft size={20} /></button>
-      <div className="mdq-carousel-dots">{mdqSlides.map((slide, slideIndex) => <button type="button" key={slide.image} aria-label={`Mostrar foto ${slideIndex + 1}`} aria-pressed={index === slideIndex} onClick={() => select(slideIndex)} />)}</div>
+      <div className="mdq-carousel-dots">{slides.map((slide, slideIndex) => <button type="button" key={slide.image} aria-label={`Mostrar foto ${slideIndex + 1}`} aria-pressed={index === slideIndex} onClick={() => select(slideIndex)} />)}</div>
       <button type="button" aria-label="Foto siguiente" onClick={() => select(index + 1)}><ChevronRight size={20} /></button>
       <button type="button" className="mdq-carousel-play" onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={18} /> : <Play size={18} />}{playing ? "Pausar" : "Reproducir"}</button>
     </div>

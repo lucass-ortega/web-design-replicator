@@ -34,6 +34,6 @@ use the editor.
 - Keep the three travel proposals in `src/components/proposals.tsx`; detail routes reuse this content without inventing dates, prices or itineraries.
 - Use semantic coastal design tokens in `src/styles.css` and CDN asset pointers for photographic media to preserve the reference identity.
 - Keep the Mercadito catalog and product-specific WhatsApp enquiries in its route; do not add prices or checkout without business instructions.
-- Isolate the MDQ photo carousel in `src/components/mdq-carousel.tsx`; manual navigation pauses playback and reduced-motion visitors start paused.
+- Share carousel playback and controls in `src/components/mdq-carousel.tsx`; keep Brazil photo configuration in `src/components/brasil-carousel.tsx` to preserve independent photo order and framing. Manual navigation pauses playback and reduced-motion visitors start paused.
 - Store desktop/mobile focal positions per carousel photo through CSS variables with centered defaults; preserve cover and playback.
-- Scope immersive viewport heights and bottom-aligned copy to `.mdq-hero` so the fixed header overlays it and other adventures stay unchanged.
+- Apply `.mdq-hero` immersive viewport heights and bottom-aligned copy to MDQ and Brazil carousels so they share the same presentation while Argentina stays unchanged.

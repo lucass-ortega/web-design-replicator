@@ -1,4 +1,5 @@
 # Trabajo actual
+- [x] Convertir la portada de Brasil en un carrusel como MDQ y comprobar sus cinco fotos en escritorio y celular.
 - [x] Ampliar el carrusel de MDQ y comprobar las cuatro fotos en escritorio y celular.
 - [x] Revisar cada diapositiva de MDQ e inicio y ajustar el encuadre en computadora y celular.
 - [x] Recrear la página de la referencia y adaptarla a celulares.

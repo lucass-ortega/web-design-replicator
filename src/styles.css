@@ -241,6 +241,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .outline-button { border: 1.5px solid var(--on-ocean); padding: 7px 17px; font-size: 14px; font-weight: 500; }
 .outline-button:hover { background: oklch(1 0 0 / .16); }
 .month-label { display: inline-block; background: var(--sea-glow); color: var(--foreground); font-weight: 700; border-radius: 30px; padding: 2px 13px; font-size: 14px; margin: -3px 0 8px; }
+.mdq-hero .month-label { align-self: flex-start; margin-top: 8px; }
 .contact-strip { color: var(--on-ocean); position: relative; overflow: hidden; background: var(--ocean-blue); padding-block: 36px 29px; clip-path: polygon(0 0, 6% 7%, 15% 10%, 26% 7%, 40% 1%, 52% 0, 67% 7%, 80% 10%, 92% 6%, 100% 0, 100% 100%, 0 100%); }
 .contact-strip > img { position: absolute; width: 100%; height: 100%; inset: 0; object-fit: cover; object-position: bottom; opacity: .2; }
 .contact-inner { position: relative; display: flex; align-items: center; gap: 32px; }
