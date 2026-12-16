@@ -1,16 +1,18 @@
-import { act, cleanup, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
-import { VeranoCarousel } from "../components/verano-carousel";
-import first from "../assets/verano-caleta.jpeg.asset.json";
+import { VeranoCarousel, veranoSlides } from "../components/verano-carousel";
 
 afterEach(() => { cleanup(); vi.useRealTimers(); });
-it("muestra cale como primera foto sin controles ni cambios hasta recibir las demás", () => {
+it("empieza por cale y continúa con las tres fotos nuevas en orden", () => {
   vi.useFakeTimers();
   render(<VeranoCarousel />);
-  expect(screen.getByRole("img")).toHaveAttribute("src", first.url);
-  expect(screen.queryByRole("button")).not.toBeInTheDocument();
-  act(() => { vi.advanceTimersByTime(15000); });
-  expect(screen.getAllByRole("img")).toHaveLength(1);
-  expect(screen.getByRole("img")).toHaveAttribute("src", first.url);
-  expect(vi.getTimerCount()).toBe(0);
+  expect(veranoSlides).toHaveLength(4);
+  expect(screen.getByRole("img")).toHaveAttribute("src", veranoSlides[0]?.image);
+  for (const next of [1, 2, 3, 0]) {
+    act(() => { vi.advanceTimersByTime(5000); });
+    expect(screen.getByRole("img")).toHaveAttribute("src", veranoSlides[next]?.image);
+  }
+  fireEvent.click(screen.getByRole("button", { name: "Mostrar foto 3" }));
+  act(() => { vi.advanceTimersByTime(10000); });
+  expect(screen.getByRole("img")).toHaveAttribute("src", veranoSlides[2]?.image);
 });
