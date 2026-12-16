@@ -23,7 +23,7 @@ export function MdqCarousel({ slides = mdqSlides, label = "Fotos de Travesías e
     return () => motion.removeEventListener("change", onChange);
   }, []);
   useEffect(() => {
-    if (!playing) return;
+    if (!playing || slides.length < 2) return;
     const timer = window.setInterval(() => setIndex((current) => (current + 1) % slides.length), 5000);
     return () => window.clearInterval(timer);
   }, [playing, slides.length]);
@@ -35,11 +35,11 @@ export function MdqCarousel({ slides = mdqSlides, label = "Fotos de Travesías e
     <div className="mdq-carousel-images" aria-label={label}>
       {slides.map((slide, slideIndex) => <img key={slide.image} className={`scene-image mdq-carousel-image${slideIndex === index ? " is-active" : ""}`} style={{ "--slide-position": slide.desktopPosition, "--slide-mobile-position": slide.mobilePosition } as CSSProperties} src={slide.image} alt={slide.alt} width={slide.width} height={slide.height} fetchPriority={slideIndex === 0 ? "high" : "low"} aria-hidden={slideIndex !== index} />)}
     </div>
-    <div className="mdq-carousel-controls">
+    {slides.length > 1 && <div className="mdq-carousel-controls">
       <button type="button" aria-label="Foto anterior" onClick={() => select(index - 1)}><ChevronLeft size={20} /></button>
       <div className="mdq-carousel-dots">{slides.map((slide, slideIndex) => <button type="button" key={slide.image} aria-label={`Mostrar foto ${slideIndex + 1}`} aria-pressed={index === slideIndex} onClick={() => select(slideIndex)} />)}</div>
       <button type="button" aria-label="Foto siguiente" onClick={() => select(index + 1)}><ChevronRight size={20} /></button>
       <button type="button" className="mdq-carousel-play" onClick={() => setPlaying((current) => !current)}>{playing ? <Pause size={18} /> : <Play size={18} />}{playing ? "Pausar" : "Reproducir"}</button>
-    </div>
+    </div>}
   </>;
 }

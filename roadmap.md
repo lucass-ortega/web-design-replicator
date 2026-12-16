@@ -1,4 +1,6 @@
 # Trabajo actual
+- [ ] Incorporar las siguientes fotos del carrusel de verano: espera las fotos de Lucas; no conservar la imagen anterior.
+- [x] Preparar la portada de verano con cale.jpeg y comprobar escritorio y celular.
 - [x] Convertir la portada de Brasil en un carrusel como MDQ y comprobar sus cinco fotos en escritorio y celular.
 - [x] Ampliar el carrusel de MDQ y comprobar las cuatro fotos en escritorio y celular.
 - [x] Revisar cada diapositiva de MDQ e inicio y ajustar el encuadre en computadora y celular.
