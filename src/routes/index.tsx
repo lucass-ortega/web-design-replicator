@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
-import sunset from "../assets/sunset.png.asset.json";
+import homeSea from "../assets/inicio-mar.jpg.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip } from "../components/site-shell";
 
 const homeSlidePositions = [
-  { desktop: "center center", mobile: "63% center" },
+  { desktop: "center center", mobile: "40% center" },
   { desktop: "center center", mobile: "72% center" },
 ];
 
@@ -27,7 +27,7 @@ function Index() {
   return (
     <main>
       <section className="summer-hero" aria-label="Próximas aventuras">
-        <img className="scene-image carousel-framed-image" style={{ "--slide-position": framing.desktop, "--slide-mobile-position": framing.mobile } as CSSProperties} src={slide === 0 ? sunset.url : proposals[1]!.image} alt="Playa y océano al atardecer" width={2160} height={720} fetchPriority="high" />
+        <img className="scene-image carousel-framed-image" style={{ "--slide-position": framing.desktop, "--slide-mobile-position": framing.mobile } as CSSProperties} src={slide === 0 ? homeSea.url : proposals[1]!.image} alt={slide === 0 ? "Nadador con boya naranja en el mar al atardecer" : proposals[1]!.alt} width={slide === 0 ? 1070 : 2160} height={slide === 0 ? 600 : 720} fetchPriority="high" />
         <div className="hero-shade" />
         <div className="hero-copy page-width">
           <h1>Viví la experiencia<br />A La Deriva</h1>
