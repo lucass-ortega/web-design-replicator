@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppIcon, whatsappUrl } from "../components/site-shell";
-import { ArrowRight, Leaf, Mountain, Waves } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import sea from "../assets/mercadito-mar.jpg.asset.json";
 import remera from "../assets/remera.jpg.asset.json";
 import buzo from "../assets/buzo.jpg.asset.json";
@@ -38,19 +38,13 @@ function Market() {
       <img className="market-hero-photo" src={sea.url} width={557} height={307} fetchPriority="high" alt="Dos viajeros con remeras A La Deriva frente al mar" />
       <div className="market-hero-wash" />
       <div className="page-width market-hero-copy">
-        <p className="eyebrow">A LA DERIVA · MERCADITO</p>
         <h1>PROFUNDO COMO UN SUEÑO</h1><div className="paint-stroke" />
         <p className="market-intro">Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua.</p>
         <a className="pill-button primary-button" href={whatsappUrl} target="_blank" rel="noreferrer"><WhatsAppIcon size={22} />Consultá por WhatsApp<ArrowRight size={20} /></a>
       </div>
     </section>
-    <section className="page-width market-benefits" aria-label="Nuestra indumentaria">
-      <div><Waves size={43} strokeWidth={1.4} /><p><strong>Diseños originales</strong><span>Inspirados en el mar y los viajes</span></p></div>
-      <div><Leaf size={43} strokeWidth={1.4} /><p><strong>Calidad y comodidad</strong><span>Para tus aventuras diarias</span></p></div>
-      <div><Mountain size={43} strokeWidth={1.4} /><p><strong>Espíritu viajero</strong><span>Indumentaria para explorar sin límites</span></p></div>
-    </section>
     <section className="page-width market-products">
-      <div className="market-heading"><p className="eyebrow"><span />NUESTRO MERCADITO</p><h2>Productos</h2><p>Estilo, aventura y libertad en cada detalle.</p></div>
+      <div className="market-heading"><h2>Productos</h2></div>
       <div className="market-product-grid">{products.map((product) => <article className="market-product" key={product.name}>
         <img src={product.image.url} width={product.width} height={product.height} loading="lazy" alt={product.alt} />
         <div className="market-product-info"><div><h3>{product.name}</h3><p>{product.description}</p></div><ProductContact name={product.name} /></div>
