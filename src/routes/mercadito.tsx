@@ -18,9 +18,9 @@ const products = [
 export const Route = createFileRoute("/mercadito")({
   head: () => ({ meta: [
     { title: "Mercadito | A La Deriva Viajes" },
-    { name: "description", content: "Llevá la esencia de A La Deriva con vos. Indumentaria y accesorios pensados para la aventura, el mar y la vida al aire libre." },
+    { name: "description", content: "Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua." },
     { property: "og:title", content: "Mercadito | A La Deriva Viajes" },
-    { property: "og:description", content: "Estilo, aventura y libertad en cada detalle. Conocé el Mercadito de A La Deriva." },
+    { property: "og:description", content: "Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ] }),
@@ -39,8 +39,8 @@ function Market() {
       <div className="market-hero-wash" />
       <div className="page-width market-hero-copy">
         <p className="eyebrow">A LA DERIVA · MERCADITO</p>
-        <h1>Mercadito</h1><div className="paint-stroke" />
-        <p className="market-intro">Llevá la esencia de A La Deriva con vos.<br />Indumentaria y accesorios pensados para<br />la aventura, el mar y la vida al aire libre.</p>
+        <h1>PROFUNDO COMO UN SUEÑO</h1><div className="paint-stroke" />
+        <p className="market-intro">Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua.</p>
         <a className="pill-button primary-button" href={whatsappUrl} target="_blank" rel="noreferrer"><WhatsAppIcon size={22} />Consultá por WhatsApp<ArrowRight size={20} /></a>
       </div>
     </section>
