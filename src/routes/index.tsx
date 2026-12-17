@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, ChevronLeft, ChevronRight, Palmtree, Sun, Waves } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import sunset from "../assets/sunset.png.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip } from "../components/site-shell";
@@ -40,7 +40,7 @@ function Index() {
       </section>
       <section id="propuestas" className="proposals-section">
         <div className="page-width"><header className="section-heading"><h2>Próximos destinos y experiencias</h2><div className="paint-stroke" /></header>
-          <div className="proposal-list">{proposals.map((proposal, index) => { const Icon = index === 0 ? Sun : index === 1 ? Palmtree : Waves; return <article className={`proposal-card proposal-${index}`} key={proposal.slug}><img className="scene-image" src={proposal.image} alt={proposal.alt} width={2160} height={720} loading="lazy" /><div className="card-shade" /><Icon className="proposal-icon" size={46} strokeWidth={1.3} /><div className="proposal-copy"><h3>{proposal.homeTitle}</h3>{proposal.month && <span className="month-label">{proposal.month}</span>}<p>{proposal.description}</p><Link className="pill-button outline-button" to="/aventuras/$destino" params={{ destino: proposal.slug }}>Conocé más <ArrowRight size={18} /></Link></div></article>; })}</div>
+          <div className="proposal-list">{proposals.map((proposal, index) => { return <article className={`proposal-card proposal-${index}`} key={proposal.slug}><img className="scene-image" src={proposal.image} alt={proposal.alt} width={2160} height={720} loading="lazy" /><div className="card-shade" /><div className="proposal-copy"><h3>{proposal.homeTitle}</h3>{proposal.month && <span className="month-label">{proposal.month}</span>}<p>{proposal.description}</p><Link className="pill-button outline-button" to="/aventuras/$destino" params={{ destino: proposal.slug }}>Conocé más <ArrowRight size={18} /></Link></div></article>; })}</div>
         </div>
       </section>
       <ContactStrip />
