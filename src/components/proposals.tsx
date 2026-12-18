@@ -42,7 +42,7 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
 };
 
 export const proposals = [
-  { slug: "verano-argentina", title: "Verano del 2027 Argentina", homeTitle: <>Verano del 2027<br />Argentina</>, image: argentina.url, alt: "Dunas, pasarela de madera y bandera argentina frente al mar", description: <>Playas, viajes en grupo y la mejor<br />energía del verano.</>, month: "" },
+  { slug: "verano-argentina", title: "Verano en La Caleta", homeTitle: <>Verano en La Caleta</>, image: argentina.url, alt: "Dunas, pasarela de madera y bandera argentina frente al mar", description: <>Playas, viajes en grupo y la mejor<br />energía del verano.</>, month: "" },
   { slug: "brasil-2027", title: "Brasil 2027", homeTitle: <>Brasil 2027</>, image: brasil.url, alt: "Playa tropical de Brasil con palmeras y agua turquesa", description: <>Playas paradisíacas, excursiones<br />y una experiencia inolvidable.</>, month: "Noviembre" },
   { slug: "travesias-mdq", title: "Travesías en MDQ", homeTitle: <>Travesías en MDQ</>, image: mdq.url, alt: "Faro junto a la costa rocosa de Mar del Plata", description: <>Escapadas, actividades y experiencias<br />únicas en Mar del Plata.</>, month: "" },
 ];
