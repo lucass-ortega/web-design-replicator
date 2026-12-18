@@ -173,6 +173,8 @@
   --sea-glow: oklch(0.8 0.14 188);
   --on-ocean: oklch(0.99 0.003 220);
   --whatsapp: oklch(0.68 0.22 145);
+  --instagram-ink: oklch(0.32 0.22 273);
+  --instagram-surface: oklch(1 0 0);
   --ocean-gradient: linear-gradient(105deg, var(--ocean-deep), var(--ocean-blue));
   --image-shade: linear-gradient(90deg, oklch(0.18 0.055 219 / .91), oklch(0.24 0.06 219 / .4) 46%, transparent 80%);
   --button-shadow: 0 5px 15px oklch(0.15 0.04 220 / .28);
@@ -250,6 +252,9 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .contact-copy p { font-size: 17px; margin: 0; }
 .contact-button { color: var(--foreground); background: var(--background); padding: 13px 25px; box-shadow: var(--button-shadow); white-space: nowrap; }
 .contact-button > svg:first-child { color: var(--whatsapp); }
+.instagram-banner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(24px, 2.2vw, 42px); min-height: clamp(280px, 33.4vw, 641px); padding: 48px 20px; background: var(--instagram-surface); color: var(--instagram-ink); text-align: center; }
+.instagram-banner h2 { font-family: Arial, sans-serif; font-size: clamp(26px, 3.75vw, 72px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; margin: 0; }
+.instagram-banner > svg { width: clamp(90px, 10vw, 192px); height: clamp(90px, 10vw, 192px); flex-shrink: 0; }
 .site-footer { background: var(--ocean-gradient); color: var(--on-ocean); padding: 24px 0 23px; position: relative; }
 .footer-grid { display: grid; grid-template-columns: 235px 285px 1fr 130px; gap: 34px; align-items: start; }
 .footer-brand { border-right: 1px solid oklch(1 0 0 / .6); min-height: 130px; display: flex; align-items: center; padding-left: 24px; }

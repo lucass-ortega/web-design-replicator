@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
 import homeSea from "../assets/inicio-mar.jpg.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip } from "../components/site-shell";
@@ -44,6 +44,10 @@ function Index() {
         </div>
       </section>
       <ContactStrip />
+      <section className="instagram-banner" aria-labelledby="instagram-banner-title">
+        <h2 id="instagram-banner-title">¡SEGUINOS EN INSTAGRAM!</h2>
+        <Instagram aria-hidden="true" strokeWidth={1.8} />
+      </section>
     </main>
   );
 }
