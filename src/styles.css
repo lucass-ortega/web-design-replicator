@@ -252,9 +252,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .contact-copy p { font-size: 17px; margin: 0; }
 .contact-button { color: var(--foreground); background: var(--background); padding: 13px 25px; box-shadow: var(--button-shadow); white-space: nowrap; }
 .contact-button > svg:first-child { color: var(--whatsapp); }
-.instagram-banner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(24px, 2.2vw, 42px); min-height: clamp(280px, 33.4vw, 641px); padding: 48px 20px; background: var(--instagram-surface); color: var(--instagram-ink); text-align: center; }
-.instagram-banner h2 { font-family: Arial, sans-serif; font-size: clamp(26px, 3.75vw, 72px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; margin: 0; }
-.instagram-banner > svg { width: clamp(90px, 10vw, 192px); height: clamp(90px, 10vw, 192px); flex-shrink: 0; }
+.instagram-banner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 148px; padding: 20px; background: var(--instagram-surface); color: var(--instagram-ink); text-align: center; }
+.instagram-banner h2 { font-family: Arial, sans-serif; font-size: clamp(26px, 2.35vw, 32px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; margin: 0; }
+.instagram-banner > svg { width: 64px; height: 64px; flex-shrink: 0; }
+@media (max-width: 760px) { .instagram-banner { min-height: 222px; } .instagram-banner > svg { width: 80px; height: 80px; } }
 .site-footer { background: var(--ocean-gradient); color: var(--on-ocean); padding: 24px 0 23px; position: relative; }
 .footer-grid { display: grid; grid-template-columns: 235px 285px 1fr 130px; gap: 34px; align-items: start; }
 .footer-brand { border-right: 1px solid oklch(1 0 0 / .6); min-height: 130px; display: flex; align-items: center; padding-left: 24px; }
