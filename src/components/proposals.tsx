@@ -43,6 +43,6 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
 
 export const proposals = [
   { slug: "verano-argentina", title: "Verano en La Caleta", homeTitle: <>Verano en La Caleta</>, image: argentina.url, alt: "Dunas, pasarela de madera y bandera argentina frente al mar", description: <>Clases de aguas abiertas para entrenar, aprender, ganar confianza y disfrutar de nadar en el mar.</>, month: "" },
-  { slug: "brasil-2027", title: "Brasil 2027", homeTitle: <>Brasil 2027</>, image: brasil.url, alt: "Playa tropical de Brasil con palmeras y agua turquesa", description: <>Playas paradisíacas, excursiones<br />y una experiencia inolvidable.</>, month: "Noviembre" },
+  { slug: "brasil-2027", title: "Brasil 2027", homeTitle: <>Brasil 2027</>, image: brasil.url, alt: "Playa tropical de Brasil con palmeras y agua turquesa", description: <>Seis días de nado en Angra dos Reis. Alojamiento, comidas, traslados, bautismo de buceo y una oportunidad única para compartir la pasión por el mar.</>, month: "Noviembre" },
   { slug: "travesias-mdq", title: "Travesías en MDQ", homeTitle: <>Travesías en MDQ</>, image: mdq.url, alt: "Faro junto a la costa rocosa de Mar del Plata", description: <>Escapadas, actividades y experiencias<br />únicas en Mar del Plata.</>, month: "" },
 ];
