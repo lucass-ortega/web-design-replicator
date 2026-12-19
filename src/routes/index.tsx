@@ -2,13 +2,14 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
-import homeSea from "../assets/inicio-nado-submarino.jpg.asset.json";
+import homeSea from "../assets/inicio-mar.jpg.asset.json";
+import homeUnderwater from "../assets/inicio-nado-submarino.jpg.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip } from "../components/site-shell";
 
 const homeSlidePositions = [
+  { desktop: "center center", mobile: "40% center" },
   { desktop: "center 35%", mobile: "58% center" },
-  { desktop: "center center", mobile: "72% center" },
 ];
 
 // The home route ships no og:image, so serve-time hosting can inject the
@@ -27,7 +28,7 @@ function Index() {
   return (
     <main>
       <section className="summer-hero" aria-label="Próximas aventuras">
-        <img className="scene-image carousel-framed-image" style={{ "--slide-position": framing.desktop, "--slide-mobile-position": framing.mobile } as CSSProperties} src={slide === 0 ? homeSea.url : proposals[1]!.image} alt={slide === 0 ? "Nadadora con antiparras bajo el agua cristalina" : proposals[1]!.alt} width={slide === 0 ? 1024 : 2160} height={slide === 0 ? 768 : 720} fetchPriority="high" />
+        <img className="scene-image carousel-framed-image" style={{ "--slide-position": framing.desktop, "--slide-mobile-position": framing.mobile } as CSSProperties} src={slide === 0 ? homeSea.url : homeUnderwater.url} alt={slide === 0 ? "Nadador con boya naranja en el mar al atardecer" : "Nadadora con antiparras bajo el agua cristalina"} width={slide === 0 ? 1070 : 1600} height={slide === 0 ? 600 : 1200} fetchPriority="high" />
         <div className="hero-shade" />
         <div className="hero-copy page-width">
           <h1>Viví la experiencia<br />A La Deriva</h1>
@@ -36,7 +37,7 @@ function Index() {
           <a className="pill-button primary-button" href="#propuestas">Ver próximas actividades <ArrowRight size={20} /></a>
         </div>
         {ready && <><button className="slide-arrow previous" aria-label="Anterior imagen" onClick={() => setSlide(slide === 0 ? 1 : 0)}><ChevronLeft /></button><button className="slide-arrow next" aria-label="Siguiente imagen" onClick={() => setSlide(slide === 0 ? 1 : 0)}><ChevronRight /></button></>}
-        <div className="slide-dots"><button aria-label="Mostrar verano en Argentina" aria-pressed={slide === 0} onClick={() => setSlide(0)} /><button aria-label="Mostrar Brasil" aria-pressed={slide === 1} onClick={() => setSlide(1)} /></div>
+        <div className="slide-dots"><button aria-label="Mostrar nadador al atardecer" aria-pressed={slide === 0} onClick={() => setSlide(0)} /><button aria-label="Mostrar nadadora bajo el agua" aria-pressed={slide === 1} onClick={() => setSlide(1)} /></div>
       </section>
       <section id="propuestas" className="proposals-section">
         <div className="page-width"><header className="section-heading"><h2>Próximos destinos y experiencias</h2><div className="paint-stroke" /></header>
