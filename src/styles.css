@@ -236,6 +236,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .proposal-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 13px; height: 214px; color: var(--on-ocean); display: flex; align-items: center; }
 .proposal-0 { height: 236px; }
 .proposal-0 .scene-image { object-position: center 10%; }
+.proposal-1 .scene-image { object-position: center 87%; }
 .proposal-2 { height: 204px; }
 .card-shade { position: absolute; inset: 0; background: transparent; }
 .proposal-icon { position: absolute; left: 37px; top: 26px; }
@@ -378,5 +379,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 }
 @media (max-width: 760px) {
  .proposal-0 .scene-image { object-position: 45% 20%; }
+ .proposal-1 .scene-image { object-position: 60% center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }

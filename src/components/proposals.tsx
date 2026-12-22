@@ -1,5 +1,5 @@
 import argentina from "../assets/verano-caleta-abrazo.jpg.asset.json";
-import brasil from "../assets/brasil.png.asset.json";
+import brasil from "../assets/brasil-nadadores-boyas.jpg.asset.json";
 import mdq from "../assets/mar-del-plata.png.asset.json";
 import type { ReactNode } from "react";
 
@@ -43,6 +43,6 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
 
 export const proposals = [
   { slug: "verano-argentina", title: "Verano en La Caleta", homeTitle: <>Verano en La Caleta</>, image: argentina.url, alt: "Tres nadadores abrazándose en el agua con boyas naranjas", description: <>Clases de aguas abiertas para entrenar, aprender, ganar confianza y disfrutar de nadar en el mar.</>, month: "" },
-  { slug: "brasil-2027", title: "Brasil 2027", homeTitle: <>Brasil 2027</>, image: brasil.url, alt: "Playa tropical de Brasil con palmeras y agua turquesa", description: <>Seis días de nado en Angra dos Reis. Alojamiento, comidas, traslados, bautismo de buceo y una oportunidad única para compartir la pasión por el mar.</>, month: "Noviembre" },
+  { slug: "brasil-2027", title: "Brasil 2027", homeTitle: <>Brasil 2027</>, image: brasil.url, alt: "Nadador en primer plano y grupo de nadadores con boyas de colores en Angra dos Reis", description: <>Seis días de nado en Angra dos Reis. Alojamiento, comidas, traslados, bautismo de buceo y una oportunidad única para compartir la pasión por el mar.</>, month: "Noviembre" },
   { slug: "travesias-mdq", title: "Travesías en MDQ", homeTitle: <>Travesías en MDQ</>, image: mdq.url, alt: "Faro junto a la costa rocosa de Mar del Plata", description: <>Nos ocupamos de preparar cada detalle, para que vos y tu grupo solo tengan que disfrutar de la experiencia de llevar la pasión por la natación a las aguas abiertas.</>, month: "" },
 ];
