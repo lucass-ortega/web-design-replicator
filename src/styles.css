@@ -238,6 +238,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .proposal-0 .scene-image { object-position: center 65%; }
 .proposal-1 .scene-image { object-position: center 87%; }
 .proposal-2 { height: 204px; }
+.proposal-2 .scene-image { object-position: center 8%; }
 .card-shade { position: absolute; inset: 0; background: transparent; }
 .proposal-icon { position: absolute; left: 37px; top: 26px; }
 .proposal-copy { position: relative; box-sizing: border-box; width: 38%; margin-left: 24px; padding: 12px 20px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; border-radius: 9px; background: var(--proposal-panel); }
@@ -380,5 +381,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 @media (max-width: 760px) {
  .proposal-0 .scene-image { object-position: 75% 65%; }
  .proposal-1 .scene-image { object-position: 60% center; }
+ .proposal-2 .scene-image { object-position: 42% 20%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
