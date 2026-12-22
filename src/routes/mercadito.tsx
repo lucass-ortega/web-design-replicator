@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppIcon, whatsappUrl } from "../components/site-shell";
 import { ArrowRight } from "lucide-react";
-import sea from "../assets/mercadito-mar.jpg.asset.json";
+import sea from "../assets/mercadito-costa-panoramica.png.asset.json";
 import remera from "../assets/remera-sin-distintivo.png.asset.json";
 import buzo from "../assets/buzo-sin-distintivo.png.asset.json";
 import piluso from "../assets/piluso-sin-distintivo.png.asset.json";
@@ -35,7 +35,7 @@ function ProductContact({ name }: { name: string }) {
 function Market() {
   return <main className="market-page">
     <section className="market-hero">
-      <img className="market-hero-photo" src={sea.url} width={557} height={307} fetchPriority="high" alt="Dos viajeros con remeras A La Deriva frente al mar" />
+      <img className="market-hero-photo" src={sea.url} width={2160} height={720} fetchPriority="high" alt="Dos viajeros con remeras A La Deriva sobre las rocas frente al mar al atardecer" />
       <div className="market-hero-wash" />
       <div className="page-width market-hero-copy">
         <h1>PROFUNDO COMO UN SUEÑO</h1><div className="paint-stroke" />
