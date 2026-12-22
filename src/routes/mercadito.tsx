@@ -2,10 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppIcon, whatsappUrl } from "../components/site-shell";
 import { ArrowRight } from "lucide-react";
 import sea from "../assets/mercadito-mar.jpg.asset.json";
-import remera from "../assets/remera.jpg.asset.json";
-import buzo from "../assets/buzo.jpg.asset.json";
-import piluso from "../assets/piluso.jpg.asset.json";
-import gorra from "../assets/gorra.jpg.asset.json";
+import remera from "../assets/remera-sin-distintivo.png.asset.json";
+import buzo from "../assets/buzo-sin-distintivo.png.asset.json";
+import piluso from "../assets/piluso-sin-distintivo.png.asset.json";
+import gorra from "../assets/gorra-sin-distintivo.png.asset.json";
 import water from "../assets/mercadito-olas.jpg.asset.json";
 
 const products = [
