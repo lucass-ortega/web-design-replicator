@@ -173,8 +173,10 @@
   --sea-glow: oklch(0.8 0.14 188);
   --on-ocean: oklch(0.99 0.003 220);
   --whatsapp: oklch(0.68 0.22 145);
-  --instagram-ink: oklch(0.32 0.22 273);
+  --instagram-ink: var(--ocean-deep);
   --instagram-surface: oklch(1 0 0);
+  --instagram-overlay: linear-gradient(90deg, oklch(0.19 0.044 224 / .48), oklch(0.19 0.044 224 / .65) 55%, oklch(0.19 0.044 224 / .4));
+  --instagram-photo-shadow: 0 7px 18px oklch(0.15 0.04 220 / .35);
   --ocean-gradient: linear-gradient(105deg, var(--ocean-deep), var(--ocean-blue));
   --image-shade: linear-gradient(90deg, oklch(0.18 0.055 219 / .91), oklch(0.24 0.06 219 / .4) 46%, transparent 80%);
   --proposal-panel-ink: oklch(0.27 0.054 229);
@@ -258,11 +260,31 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .contact-copy p { font-size: 17px; margin: 0; }
 .contact-button { color: var(--foreground); background: var(--background); padding: 13px 25px; box-shadow: var(--button-shadow); white-space: nowrap; }
 .contact-button > svg:first-child { color: var(--whatsapp); }
-.instagram-banner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-height: 148px; padding: 20px; background: var(--instagram-surface); color: var(--instagram-ink); text-align: center; }
-.instagram-banner h2 { font-family: Arial, sans-serif; font-size: clamp(26px, 2.35vw, 32px); font-weight: 800; line-height: 1.1; letter-spacing: -1px; margin: 0; }
-.instagram-banner-link { display: grid; place-items: center; color: inherit; }
-.instagram-banner-link > svg { width: 64px; height: 64px; flex-shrink: 0; }
-@media (max-width: 760px) { .instagram-banner { min-height: 222px; } .instagram-banner-link > svg { width: 80px; height: 80px; } }
+.instagram-banner { position: relative; isolation: isolate; overflow: hidden; background: var(--ocean-deep); color: var(--on-ocean); padding-block: 38px; }
+.instagram-backdrop, .instagram-overlay { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.instagram-backdrop { object-fit: cover; object-position: center 53%; }
+.instagram-overlay { background: var(--instagram-overlay); }
+.instagram-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) minmax(0, .95fr); gap: 30px; align-items: center; min-height: 200px; }
+.instagram-polaroids { position: relative; height: 200px; min-width: 0; }
+.instagram-polaroids figure { position: absolute; width: 43%; height: 175px; margin: 0; padding: 7px 7px 22px; background: var(--instagram-surface); box-shadow: var(--instagram-photo-shadow); transform: rotate(var(--photo-rotation)); transition: transform .25s ease; }
+.instagram-polaroids figure:nth-child(1) { left: 1%; top: 8px; --photo-rotation: -12deg; z-index: 3; }
+.instagram-polaroids figure:nth-child(2) { left: 29%; top: 16px; --photo-rotation: 7deg; z-index: 1; }
+.instagram-polaroids figure:nth-child(3) { left: 55%; top: 9px; --photo-rotation: 15deg; z-index: 2; }
+.instagram-polaroids img { width: 100%; height: 100%; object-fit: cover; }
+.instagram-heading { display: flex; align-items: flex-start; gap: 15px; min-width: 0; }
+.instagram-banner h2 { font-size: clamp(26px, 2.4vw, 34px); font-weight: 800; line-height: 1.12; letter-spacing: -.8px; margin: 0; }
+.instagram-heading .paint-stroke { width: 90%; max-width: 210px; height: 10px; margin: 16px 0 0; }
+.instagram-banner-link { display: grid; place-items: center; color: inherit; flex-shrink: 0; border-radius: 8px; }
+.instagram-banner-link > svg { width: 47px; height: 47px; }
+.instagram-invitation { border-left: 1px solid color-mix(in oklch, var(--on-ocean) 50%, transparent); padding-left: 30px; min-width: 0; }
+.instagram-invitation p { font-size: 17px; line-height: 1.5; margin: 0 0 19px; }
+.instagram-profile-button { background: var(--instagram-surface); color: var(--instagram-ink); padding: 12px 20px; gap: 12px; font-size: 16px; font-weight: 750; box-shadow: var(--button-shadow); transition: transform .25s ease, background .25s ease; }
+.instagram-profile-button svg { transform: rotate(-45deg); flex-shrink: 0; }
+.instagram-banner a:focus-visible { outline: 3px solid var(--sea-glow); outline-offset: 5px; }
+@media (hover: hover) { .instagram-polaroids figure:hover { transform: translateY(-6px) rotate(var(--photo-rotation)); z-index: 4; } .instagram-profile-button:hover { transform: translateY(-3px); background: var(--muted); } }
+@media (min-width: 761px) and (max-width: 1100px) { .instagram-layout { gap: 20px; } .instagram-polaroids { height: 160px; } .instagram-polaroids figure { height: 135px; padding: 5px 5px 17px; } .instagram-heading { gap: 9px; } .instagram-banner-link > svg { width: 34px; height: 34px; } .instagram-banner h2 { font-size: 25px; } .instagram-invitation { padding-left: 20px; } .instagram-invitation p { font-size: 14px; } .instagram-profile-button { font-size: 13px; padding: 11px 14px; gap: 7px; } }
+@media (max-width: 760px) { .instagram-banner { padding-block: 34px 27px; } .instagram-backdrop { object-position: 70% center; } .instagram-layout { grid-template-columns: minmax(0, 1fr); gap: 23px; text-align: center; } .instagram-heading { grid-row: 1; justify-content: center; align-items: center; max-width: 340px; margin-inline: auto; } .instagram-heading .paint-stroke { margin-inline: auto; } .instagram-banner h2 { font-size: 29px; } .instagram-invitation { grid-row: 2; border: 0; padding: 0; max-width: 330px; margin-inline: auto; } .instagram-invitation p { font-size: 16px; margin-bottom: 15px; } .instagram-polaroids { grid-row: 3; width: min(100%, 335px); height: 177px; margin: 7px auto 0; } .instagram-polaroids figure { height: 149px; } }
+@media (prefers-reduced-motion: reduce) { .instagram-polaroids figure, .instagram-profile-button { transition: none; } }
 .site-footer { background: var(--ocean-gradient); color: var(--on-ocean); padding: 24px 0 23px; position: relative; }
 .footer-grid { display: grid; grid-template-columns: 235px 285px 1fr 130px; gap: 34px; align-items: start; }
 .footer-brand { border-right: 1px solid oklch(1 0 0 / .6); min-height: 130px; display: flex; align-items: center; padding-left: 24px; }

@@ -4,6 +4,10 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
 import homeSea from "../assets/inicio-mar.jpg.asset.json";
 import homeUnderwater from "../assets/inicio-nado-submarino.jpg.asset.json";
+import instagramCoast from "../assets/sunset.png.asset.json";
+import instagramSummer from "../assets/verano-grupo-boyas.jpeg.asset.json";
+import instagramBrazil from "../assets/angra-grupo.jpg.asset.json";
+import instagramMdq from "../assets/mar-del-plata.png.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip, instagramUrl } from "../components/site-shell";
 
@@ -46,8 +50,23 @@ function Index() {
       </section>
       <ContactStrip />
       <section className="instagram-banner" aria-labelledby="instagram-banner-title">
-        <h2 id="instagram-banner-title">¡SEGUINOS EN INSTAGRAM!</h2>
-        <a className="instagram-banner-link" href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Abrir el Instagram de A La Deriva"><Instagram aria-hidden="true" strokeWidth={1.8} /></a>
+        <img className="instagram-backdrop" src={instagramCoast.url} alt="" width={2048} height={715} loading="lazy" />
+        <div className="instagram-overlay" />
+        <div className="page-width instagram-layout">
+          <div className="instagram-polaroids" aria-label="Destinos y experiencias de A La Deriva">
+            <figure><img src={instagramSummer.url} alt="Nadadores con boyas en La Caleta" width={1280} height={720} loading="lazy" /></figure>
+            <figure><img src={instagramBrazil.url} alt="Grupo de nadadores en la playa de Angra" width={961} height={479} loading="lazy" /></figure>
+            <figure><img src={instagramMdq.url} alt="Costa de Mar del Plata" width={2160} height={720} loading="lazy" /></figure>
+          </div>
+          <div className="instagram-heading">
+            <a className="instagram-banner-link" href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Abrir el Instagram de A La Deriva"><Instagram aria-hidden="true" strokeWidth={1.8} /></a>
+            <div><h2 id="instagram-banner-title">¡SEGUINOS EN INSTAGRAM!</h2><div className="paint-stroke" aria-hidden="true" /></div>
+          </div>
+          <div className="instagram-invitation">
+            <p>Viví los viajes, experiencias y próximos destinos en nuestro Instagram.</p>
+            <a className="pill-button instagram-profile-button" href={instagramUrl} target="_blank" rel="noreferrer">@aladerivaviajes <ArrowRight size={22} aria-hidden="true" /></a>
+          </div>
+        </div>
       </section>
     </main>
   );
