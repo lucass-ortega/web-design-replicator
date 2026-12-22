@@ -4,7 +4,7 @@ import { render, screen, within } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
-import { SiteFooter, instagramUrl } from "../components/site-shell";
+import { instagramUrl } from "../components/site-shell";
 
 describe("Instagram en el sitio", () => {
   it("el ícono del pie de página abre el perfil indicado por Lucas", async () => {
@@ -15,11 +15,10 @@ describe("Instagram en el sitio", () => {
       defaultPreload: false,
     });
     await router.load();
-    const { container } = render(<RouterProvider router={router}><SiteFooter /></RouterProvider>);
+    render(<RouterProvider router={router} />);
 
-    const footer = container.querySelector("footer");
-    expect(footer).not.toBeNull();
-    const link = await within(footer as HTMLElement).findByRole("link", { name: "Instagram de A La Deriva" });
+    const footer = await screen.findByRole("contentinfo");
+    const link = within(footer).getByRole("link", { name: "Instagram de A La Deriva" });
     expect(link).toHaveAttribute("href", instagramUrl);
     expect(link).toHaveAttribute("target", "_blank");
   });
