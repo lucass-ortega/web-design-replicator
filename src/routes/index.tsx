@@ -5,7 +5,7 @@ import { ArrowRight, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
 import homeSea from "../assets/inicio-mar.jpg.asset.json";
 import homeUnderwater from "../assets/inicio-nado-submarino.jpg.asset.json";
 import { proposals } from "../components/proposals";
-import { ContactStrip } from "../components/site-shell";
+import { ContactStrip, instagramUrl } from "../components/site-shell";
 
 const homeSlidePositions = [
   { desktop: "center center", mobile: "40% center" },
@@ -47,7 +47,7 @@ function Index() {
       <ContactStrip />
       <section className="instagram-banner" aria-labelledby="instagram-banner-title">
         <h2 id="instagram-banner-title">¡SEGUINOS EN INSTAGRAM!</h2>
-        <Instagram aria-hidden="true" strokeWidth={1.8} />
+        <a className="instagram-banner-link" href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Abrir el Instagram de A La Deriva"><Instagram aria-hidden="true" strokeWidth={1.8} /></a>
       </section>
     </main>
   );
