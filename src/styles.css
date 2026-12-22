@@ -235,7 +235,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .proposal-list { display: flex; flex-direction: column; gap: 10px; }
 .proposal-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 13px; height: 214px; color: var(--on-ocean); display: flex; align-items: center; }
 .proposal-0 { height: 236px; }
-.proposal-0 .scene-image { object-position: center 10%; }
+.proposal-0 .scene-image { object-position: center 65%; }
 .proposal-1 .scene-image { object-position: center 87%; }
 .proposal-2 { height: 204px; }
 .card-shade { position: absolute; inset: 0; background: transparent; }
@@ -378,7 +378,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
  .info-page { padding-block: calc(45px + var(--header-height)) 65px; min-height: 380px; } .info-page h1 { letter-spacing: -1.2px; } .info-page p:not(.eyebrow) { font-size: 17px; } .detail-hero { height: calc(340px + var(--header-height)); } .detail-copy h1 { letter-spacing: -1px; } .detail-copy .eyebrow { font-size: 10px; letter-spacing: 2px; }
 }
 @media (max-width: 760px) {
- .proposal-0 .scene-image { object-position: 45% 20%; }
+ .proposal-0 .scene-image { object-position: 75% 65%; }
  .proposal-1 .scene-image { object-position: 60% center; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
