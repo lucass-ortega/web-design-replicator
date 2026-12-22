@@ -82,10 +82,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "A La Deriva Viajes" },
+      { title: "A La Deriva" },
       { name: "description", content: "Viajes grupales, travesías y experiencias por Argentina y Brasil." },
-      { name: "author", content: "A La Deriva Viajes" },
-      { property: "og:title", content: "A La Deriva Viajes" },
+      { name: "author", content: "A La Deriva" },
+      { property: "og:title", content: "A La Deriva" },
       { property: "og:description", content: "Viajes grupales, travesías y experiencias por Argentina y Brasil." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

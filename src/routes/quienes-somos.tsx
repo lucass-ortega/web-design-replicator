@@ -5,13 +5,13 @@ import caroydami from "../assets/caroydami-playa.jpg.asset.json";
 export const Route = createFileRoute("/quienes-somos")({
   head: () => ({
     meta: [
-      { title: "¿Quiénes somos? | A La Deriva Viajes" },
+      { title: "¿Quiénes somos? | A La Deriva" },
       {
         name: "description",
         content:
           "Conocé a Caro y Dami, creadores de A La Deriva: comunidad, mar y aguas abiertas.",
       },
-      { property: "og:title", content: "¿Quiénes somos? | A La Deriva Viajes" },
+      { property: "og:title", content: "¿Quiénes somos? | A La Deriva" },
       {
         property: "og:description",
         content:

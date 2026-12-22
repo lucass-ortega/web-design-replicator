@@ -20,7 +20,7 @@ const homeSlidePositions = [
 // project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
   component: Index,
-  head: () => ({ meta: [{ title: "A La Deriva Viajes | Próximas aventuras costeras" }, { name: "description", content: "Viví la experiencia A La Deriva. Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:title", content: "A La Deriva Viajes | Próximas aventuras costeras" }, { property: "og:description", content: "Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
+  head: () => ({ meta: [{ title: "A La Deriva | Próximas aventuras costeras" }, { name: "description", content: "Viví la experiencia A La Deriva. Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:title", content: "A La Deriva | Próximas aventuras costeras" }, { property: "og:description", content: "Travesías y salidas grupales de aguas abiertas a los mejores destinos de Argentina y Brasil." }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
 });
 
 // IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.

@@ -17,9 +17,9 @@ const products = [
 
 export const Route = createFileRoute("/mercadito")({
   head: () => ({ meta: [
-    { title: "Mercadito | A La Deriva Viajes" },
+    { title: "Mercadito | A La Deriva" },
     { name: "description", content: "Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua." },
-    { property: "og:title", content: "Mercadito | A La Deriva Viajes" },
+    { property: "og:title", content: "Mercadito | A La Deriva" },
     { property: "og:description", content: "Esta colección nace de nuestra conexión con el mar, de las aventuras compartidas y de esa sensación de libertad que nos regala el agua. Prendas y accesorios para llevar un poquito de A la Deriva con vos, dentro y fuera del agua." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
