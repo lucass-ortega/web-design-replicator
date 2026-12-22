@@ -13,7 +13,7 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
       <p>Te invitamos a descubrir Angra dos Reis durante seis días de aventura, exploración y conexión con el agua. Un paraíso de islas, playas y aguas cristalinas que vamos a recorrer nadando, descubriendo también el mundo submarino con un bautismo de buceo.</p>
       <p>Una experiencia pensada para disfrutar sin preocupaciones: alojamiento, comidas y traslados incluidos pero, sobre todo, muchas oportunidades para compartir nuestra pasión por el mar, conocer nuevos rincones y crear recuerdos junto a una comunidad que siente y vive las aguas abiertas.</p>
       <p>Seis días de nado. Todo el mar. Una misma pasión.</p>
-      <p>💙 Angra nos espera en 2027. ¿Venís a vivirlo?</p>
+      <p>🌊 Angra nos espera en 2027. ¿Venís a vivirlo?</p>
     </>,
   },
   "travesias-mdq": {
