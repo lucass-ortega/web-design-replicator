@@ -63,7 +63,7 @@ function Index() {
           </div>
           <div className="instagram-invitation">
             <p>Viví los viajes, experiencias y próximos destinos en nuestro Instagram.</p>
-            <a className="pill-button instagram-profile-button" href={instagramUrl} target="_blank" rel="noreferrer">@aladerivaviajes <ArrowRight size={22} aria-hidden="true" /></a>
+            <a className="pill-button instagram-profile-button" href={instagramUrl} target="_blank" rel="noreferrer">aladeriva.viajes <ArrowRight size={22} aria-hidden="true" /></a>
           </div>
         </div>
       </section>
