@@ -36,7 +36,6 @@ function Index() {
         <div className="hero-shade" />
         <div className="hero-copy page-width">
           <h1>Viví la experiencia<br />A La Deriva</h1>
-          <div className="paint-stroke hero-stroke" />
           <p className="hero-description">Travesías y salidas grupales de aguas abiertas<br />a los mejores destinos de Argentina y Brasil</p>
           <a className="pill-button primary-button" href="#propuestas">Ver próximas actividades <ArrowRight size={20} /></a>
         </div>
