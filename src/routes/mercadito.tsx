@@ -9,10 +9,10 @@ import gorra from "../assets/gorra-sin-distintivo.png.asset.json";
 import water from "../assets/mercadito-olas.jpg.asset.json";
 
 const products = [
-  { name: "Remera A La Deriva", description: "Comodidad y estilo para tus aventuras.", image: remera, alt: "Remera A La Deriva junto al mar", width: 451, height: 248 },
-  { name: "Buzo con Capucha", description: "Abrigo liviano, espíritu viajero.", image: buzo, alt: "Buzo con capucha en la playa", width: 451, height: 248 },
-  { name: "Piluso Profundo Sueño", description: "Protección y estilo en la playa.", image: piluso, alt: "Indumentaria Profundo Sueño junto al mar", width: 451, height: 232 },
-  { name: "Gorra Trucker", description: "Un clásico de A La Deriva.", image: gorra, alt: "Accesorios A La Deriva para disfrutar al aire libre", width: 451, height: 232 },
+  { name: "Remera A La Deriva", image: remera, alt: "Remera A La Deriva junto al mar", width: 451, height: 248 },
+  { name: "Buzo con Capucha", image: buzo, alt: "Buzo con capucha en la playa", width: 451, height: 248 },
+  { name: "Piluso Profundo Sueño", image: piluso, alt: "Indumentaria Profundo Sueño junto al mar", width: 451, height: 232 },
+  { name: "Gorra Trucker", image: gorra, alt: "Accesorios A La Deriva para disfrutar al aire libre", width: 451, height: 232 },
 ];
 
 export const Route = createFileRoute("/mercadito")({
@@ -47,7 +47,7 @@ function Market() {
       <div className="market-heading"><h2>Productos</h2></div>
       <div className="market-product-grid">{products.map((product) => <article className="market-product" key={product.name}>
         <img src={product.image.url} width={product.width} height={product.height} loading="lazy" alt={product.alt} />
-        <div className="market-product-info"><div><h3>{product.name}</h3><p>{product.description}</p></div><ProductContact name={product.name} /></div>
+        <div className="market-product-info"><div><h3>{product.name}</h3></div><ProductContact name={product.name} /></div>
       </article>)}</div>
     </section>
     <section className="contact-strip market-contact">
