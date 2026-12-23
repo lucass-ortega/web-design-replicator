@@ -10,9 +10,9 @@ import water from "../assets/mercadito-olas.jpg.asset.json";
 
 const products = [
   { name: "Remera A La Deriva", image: remera, alt: "Remera A La Deriva junto al mar", width: 451, height: 248 },
-  { name: "Buzo con Capucha", image: buzo, alt: "Buzo con capucha en la playa", width: 451, height: 248 },
-  { name: "Piluso Profundo Sueño", image: piluso, alt: "Indumentaria Profundo Sueño junto al mar", width: 451, height: 232 },
-  { name: "Gorra Trucker", image: gorra, alt: "Accesorios A La Deriva para disfrutar al aire libre", width: 451, height: 232 },
+  { name: "Gorra con visera", image: buzo, alt: "Gorra con visera A La Deriva en la playa", width: 451, height: 248 },
+  { name: "Buzo con capucha", image: piluso, alt: "Buzo con capucha Profundo Sueño junto al mar", width: 451, height: 232 },
+  { name: "Gorro australiano", image: gorra, alt: "Gorro australiano A La Deriva junto al mar", width: 451, height: 232 },
 ];
 
 export const Route = createFileRoute("/mercadito")({
