@@ -7,7 +7,7 @@ import homeUnderwater from "../assets/inicio-nado-submarino.jpg.asset.json";
 import instagramCoast from "../assets/sunset.png.asset.json";
 import instagramSummer from "../assets/verano-grupo-boyas.jpeg.asset.json";
 import instagramBrazil from "../assets/angra-grupo.jpg.asset.json";
-import instagramMdq from "../assets/mar-del-plata.png.asset.json";
+import instagramMdq from "../assets/dos-nadadoras-en-el-mar.jpg.asset.json";
 import { proposals } from "../components/proposals";
 import { ContactStrip, instagramUrl } from "../components/site-shell";
 
@@ -55,7 +55,7 @@ function Index() {
           <div className="instagram-polaroids" aria-label="Destinos y experiencias de A La Deriva">
             <figure><img src={instagramSummer.url} alt="Nadadores con boyas en La Caleta" width={1280} height={720} loading="lazy" /></figure>
             <figure><img src={instagramBrazil.url} alt="Grupo de nadadores en la playa de Angra" width={961} height={479} loading="lazy" /></figure>
-            <figure><img src={instagramMdq.url} alt="Costa de Mar del Plata" width={2160} height={720} loading="lazy" /></figure>
+            <figure><img src={instagramMdq.url} alt="Dos nadadoras sonriendo en el mar con una boya naranja" width={709} height={518} loading="lazy" /></figure>
           </div>
           <div className="instagram-heading">
             <a className="instagram-banner-link" href={instagramUrl} target="_blank" rel="noreferrer" aria-label="Abrir el Instagram de A La Deriva"><Instagram aria-hidden="true" strokeWidth={1.8} /></a>
