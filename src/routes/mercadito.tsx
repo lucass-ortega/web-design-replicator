@@ -29,7 +29,7 @@ export const Route = createFileRoute("/mercadito")({
 
 function ProductContact({ name }: { name: string }) {
   const href = "https://wa.me/5491154976159?text=" + encodeURIComponent(`¡Hola A La Deriva! Quiero consultar disponibilidad, talles y formas de entrega de ${name}.`);
-  return <a className="pill-button primary-button market-product-button" href={href} target="_blank" rel="noreferrer" aria-label={`Consultar por WhatsApp: ${name}`}><WhatsAppIcon size={20} /><span>Consultar por WhatsApp</span><ArrowRight size={18} /></a>;
+  return <a className="pill-button primary-button market-product-button" href={href} target="_blank" rel="noreferrer" aria-label={`Consultá por WhatsApp: ${name}`}><WhatsAppIcon size={20} /><span>Consultá por WhatsApp</span><ArrowRight size={18} /></a>;
 }
 
 function Market() {
