@@ -24,7 +24,7 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
       <p>¿Sos profe de natación, entrenador o referente de un grupo? Te proponemos compartir un fin de semana diferente en el mar.</p>
       <p>Organizamos trips durante todo el año y nos ocupamos de preparar cada detalle: operativos de seguridad, entrenamientos guiados en aguas abiertas, alojamiento y logística, para que vos y tu grupo solo tengan que disfrutar de la experiencia.</p>
       <p>Una oportunidad para salir de la rutina, fortalecer los vínculos y llevar la pasión por la natación a las aguas abiertas.</p>
-      <p>¿Traés a tu grupo? ¡El mar nos espera!</p>
+      <p>🌊 ¿Traés a tu grupo? ¡El mar nos espera!</p>
     </>,
   },
   "verano-argentina": {
