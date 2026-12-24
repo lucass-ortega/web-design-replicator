@@ -1,9 +1,9 @@
 import { MdqCarousel } from "./mdq-carousel";
-import first from "../assets/angra-nado.jpg.asset.json";
-import second from "../assets/angra-tabla.jpg.asset.json";
-import third from "../assets/angra-grupo.jpg.asset.json";
-import fourth from "../assets/angra-buceo.jpeg.asset.json";
-import fifth from "../assets/angra-travesia.jpg.asset.json";
+const first = { url: "/images/angra-nado.jpg" };
+const second = { url: "/images/angra-tabla.jpg" };
+const third = { url: "/images/angra-grupo.jpg" };
+const fourth = { url: "/images/angra-buceo.jpeg" };
+const fifth = { url: "/images/angra-travesia.jpg" };
 
 export const brasilSlides = [
   { image: first.url, alt: "Nadadores con boyas frente a las montañas de Angra", width: 879, height: 521, desktopPosition: "center 65%", mobilePosition: "35% center" },

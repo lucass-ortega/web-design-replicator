@@ -1,8 +1,8 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ArrowRight, Facebook, Instagram, Mail, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import brand from "../assets/brand-logo-oficial.png.asset.json";
-import mdq from "../assets/mar-del-plata.png.asset.json";
+const brand = { url: "/images/a-la-deriva-logo-oficial.png" };
+const mdq = { url: "/images/costa-mar-del-plata.png" };
 
 export const whatsappUrl = "https://wa.me/5491154976159?text=" + encodeURIComponent("¡Hola A La Deriva! Quiero conocer las próximas actividades y planificar mi viaje.");
 export const instagramUrl = "https://www.instagram.com/aladeriva.viajes/?h";

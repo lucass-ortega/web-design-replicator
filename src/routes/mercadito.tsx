@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppIcon, whatsappUrl } from "../components/site-shell";
 import { ArrowRight } from "lucide-react";
-import sea from "../assets/mercadito-costa-panoramica.png.asset.json";
-import remera from "../assets/remera-sin-distintivo.png.asset.json";
-import buzo from "../assets/buzo-sin-distintivo.png.asset.json";
-import piluso from "../assets/piluso-sin-distintivo.png.asset.json";
-import gorra from "../assets/gorra-sin-distintivo.png.asset.json";
-import water from "../assets/mercadito-olas.jpg.asset.json";
+const sea = { url: "/images/mercadito-costa-panoramica.png" };
+const remera = { url: "/images/remera-sin-distintivo.png" };
+const buzo = { url: "/images/buzo-sin-distintivo.png" };
+const piluso = { url: "/images/piluso-sin-distintivo.png" };
+const gorra = { url: "/images/gorra-sin-distintivo.png" };
+const water = { url: "/images/mercadito-olas.jpg" };
 
 const products = [
   { name: "Remera A La Deriva", image: remera, alt: "Remera A La Deriva junto al mar", width: 451, height: 248 },

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ContactStrip } from "../components/site-shell";
-import caroydami from "../assets/caroydami-playa.jpg.asset.json";
+const caroydami = { url: "/images/caroydami-playa.jpg" };
 
 export const Route = createFileRoute("/quienes-somos")({
   head: () => ({

@@ -1,6 +1,6 @@
-import argentina from "../assets/verano-caleta-nadadores-olas.jpeg.asset.json";
-import brasil from "../assets/brasil-nadadores-boyas.jpg.asset.json";
-import mdq from "../assets/mdq-banner-abrazo.jpg.asset.json";
+const argentina = { url: "/images/verano-caleta-nadadores-olas.jpeg" };
+const brasil = { url: "/images/brasil-nadadores-boyas.jpg" };
+const mdq = { url: "/images/mdq-banner-abrazo.jpg" };
 import type { ReactNode } from "react";
 
 export const adventureDetails: Record<string, { title: string; subtitle?: string; description: string; content: ReactNode }> = {

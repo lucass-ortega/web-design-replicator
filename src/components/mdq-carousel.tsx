@@ -1,9 +1,9 @@
 import { useEffect, useState, type CSSProperties } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
-import first from "../assets/mdq-nado-grupal.jpg.asset.json";
-import second from "../assets/mdq-comunidad-playa.jpg.asset.json";
-import third from "../assets/mdq-entrenamiento-mar.jpg.asset.json";
-import fourth from "../assets/mdq-abrazo-agua.jpg.asset.json";
+const first = { url: "/images/mdq-nado-grupal.jpg" };
+const second = { url: "/images/mdq-comunidad-playa.jpg" };
+const third = { url: "/images/mdq-entrenamiento-mar.jpg" };
+const fourth = { url: "/images/mdq-abrazo-agua.jpg" };
 
 export const mdqSlides = [
   { image: first.url, alt: "Grupo de nadadores en el mar de Mar del Plata", width: 1125, height: 624, desktopPosition: "center center", mobilePosition: "52% center" },

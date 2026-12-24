@@ -32,7 +32,7 @@ use the editor.
 ## Project architecture
 - Keep the shared travel header, footer and WhatsApp link in `src/components/site-shell.tsx` so contact and navigation stay consistent across pages.
 - Keep the three travel proposals in `src/components/proposals.tsx`; detail routes reuse this content without inventing dates, prices or itineraries.
-- Use semantic coastal design tokens in `src/styles.css` and CDN asset pointers for photographic media to preserve the reference identity.
+- Use semantic coastal design tokens in `src/styles.css`; serve original image bytes from `public/images` via `/images/` paths so all hosts can load them. Keep old CDN pointers only in `.lovable/asset-archive` for historical deployments, never import them into app code.
 - Keep the Mercadito catalog and product-specific WhatsApp enquiries in its route; do not add prices or checkout without business instructions.
 - Share carousel playback and controls in `src/components/mdq-carousel.tsx`; keep Brazil and summer photo configurations in their own carousel modules to preserve independent order and framing. Manual navigation pauses playback, reduced-motion visitors start paused, and single-photo sets have no timer or navigation controls.
 - Store desktop/mobile focal positions per carousel photo through CSS variables with centered defaults; preserve cover and playback.

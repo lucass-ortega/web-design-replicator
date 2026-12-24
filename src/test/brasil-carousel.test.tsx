@@ -1,11 +1,11 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { BrasilCarousel, brasilSlides } from "../components/brasil-carousel";
-import first from "../assets/angra-nado.jpg.asset.json";
-import second from "../assets/angra-tabla.jpg.asset.json";
-import third from "../assets/angra-grupo.jpg.asset.json";
-import fourth from "../assets/angra-buceo.jpeg.asset.json";
-import fifth from "../assets/angra-travesia.jpg.asset.json";
+const first = { url: "/images/angra-nado.jpg" };
+const second = { url: "/images/angra-tabla.jpg" };
+const third = { url: "/images/angra-grupo.jpg" };
+const fourth = { url: "/images/angra-buceo.jpeg" };
+const fifth = { url: "/images/angra-travesia.jpg" };
 
 afterEach(() => { cleanup(); vi.useRealTimers(); vi.restoreAllMocks(); });
 describe("Carrusel de Brasil", () => {

@@ -1,0 +1,446 @@
+[
+  {
+    "filename": "angra-buceo.jpeg",
+    "path": "/images/angra-buceo.jpeg",
+    "bytes": 121408,
+    "sha256": "afbe374ad517f923424833d5e4d3004a485bb231a96832e0ba5156e915b978b0",
+    "dimensions": [
+      1280,
+      1120
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/angra-buceo.jpeg.asset.json"
+  },
+  {
+    "filename": "angra-grupo.jpg",
+    "path": "/images/angra-grupo.jpg",
+    "bytes": 147124,
+    "sha256": "b10508c0f9a3b74c113d260696800a006da0344d493a0d32af120cbfe6a58a9e",
+    "dimensions": [
+      961,
+      479
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/angra-grupo.jpg.asset.json"
+  },
+  {
+    "filename": "angra-nado.jpg",
+    "path": "/images/angra-nado.jpg",
+    "bytes": 125510,
+    "sha256": "4e899f0e3897dffb91a2299f111e0ebe276074bb5749d446116faf694da563fa",
+    "dimensions": [
+      879,
+      521
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/angra-nado.jpg.asset.json"
+  },
+  {
+    "filename": "angra-tabla.jpg",
+    "path": "/images/angra-tabla.jpg",
+    "bytes": 174515,
+    "sha256": "d5a2b42ff9b618e2ce70657d031da01392153296f0feca775e946ee2be8ca5df",
+    "dimensions": [
+      1125,
+      634
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/angra-tabla.jpg.asset.json"
+  },
+  {
+    "filename": "angra-travesia.jpg",
+    "path": "/images/angra-travesia.jpg",
+    "bytes": 161643,
+    "sha256": "cee5ed3a66463cf89aa49bcfb68270cd2586fe6051210cf81c7a0eac25792b8e",
+    "dimensions": [
+      1131,
+      639
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/angra-travesia.jpg.asset.json"
+  },
+  {
+    "filename": "verano-argentina.png",
+    "path": "/images/verano-argentina.png",
+    "bytes": 2348040,
+    "sha256": "68d71ac3157f1ed1ab7cead3afa35248e9d20059ceffb80bf016c577358b5c61",
+    "dimensions": [
+      2160,
+      720
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/argentina.png.asset.json"
+  },
+  {
+    "filename": "a-la-deriva-logo-oficial.png",
+    "path": "/images/a-la-deriva-logo-oficial.png",
+    "bytes": 148465,
+    "sha256": "c0a2d6fd5bed5c835a76c52e39342919340d3f1bb7b6ba88fe8cc93a8d920280",
+    "dimensions": [
+      942,
+      574
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/brand-logo-oficial.png.asset.json"
+  },
+  {
+    "filename": "brasil-nadadores-boyas.jpg",
+    "path": "/images/brasil-nadadores-boyas.jpg",
+    "bytes": 125510,
+    "sha256": "4e899f0e3897dffb91a2299f111e0ebe276074bb5749d446116faf694da563fa",
+    "dimensions": [
+      879,
+      521
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/brasil-nadadores-boyas.jpg.asset.json"
+  },
+  {
+    "filename": "playa-brasil.png",
+    "path": "/images/playa-brasil.png",
+    "bytes": 2462058,
+    "sha256": "787a2c1460daa6969725aa1d288f19fcb7ac1e3de276097fa0003878e2b1fe55",
+    "dimensions": [
+      2160,
+      720
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/brasil.png.asset.json"
+  },
+  {
+    "filename": "buzo-sin-distintivo.png",
+    "path": "/images/buzo-sin-distintivo.png",
+    "bytes": 166664,
+    "sha256": "93d10c2471f87c5cb4fd196f1d96a93167f8925f440587cde81c22c039887c46",
+    "dimensions": [
+      451,
+      248
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/buzo-sin-distintivo.png.asset.json"
+  },
+  {
+    "filename": "buzo.jpg",
+    "path": "/images/buzo.jpg",
+    "bytes": 47613,
+    "sha256": "69628bad691151c1284f34cba6b2e58c0dff08a1d2ff74d99a2630900a3227f0",
+    "dimensions": [
+      451,
+      248
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/buzo.jpg.asset.json"
+  },
+  {
+    "filename": "caroydami-playa.jpg",
+    "path": "/images/caroydami-playa.jpg",
+    "bytes": 120028,
+    "sha256": "5234a48a24f19916cd181c1217761af8df6a441a24f7a52938f14c2b2a77d444",
+    "dimensions": [
+      1117,
+      632
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/caroydami-playa.jpg.asset.json"
+  },
+  {
+    "filename": "dos-nadadoras-en-el-mar.jpg",
+    "path": "/images/dos-nadadoras-en-el-mar.jpg",
+    "bytes": 85392,
+    "sha256": "abf68e381e7a0a21eaf0a85f4beaa04da46a658fcc8635c15ce6b6e3d1b643fe",
+    "dimensions": [
+      709,
+      518
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/dos-nadadoras-en-el-mar.jpg.asset.json"
+  },
+  {
+    "filename": "gorra-sin-distintivo.png",
+    "path": "/images/gorra-sin-distintivo.png",
+    "bytes": 154510,
+    "sha256": "3e14831829c4421c8c2a0d2f23f344b2afc0a2c19acc7815196acbeeaf219c3b",
+    "dimensions": [
+      451,
+      232
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/gorra-sin-distintivo.png.asset.json"
+  },
+  {
+    "filename": "gorra.jpg",
+    "path": "/images/gorra.jpg",
+    "bytes": 41983,
+    "sha256": "4cfa8fd4784829a4de33bcf7c0e965fda2fc1d4c7e2218270af9a871081b16fb",
+    "dimensions": [
+      451,
+      232
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/gorra.jpg.asset.json"
+  },
+  {
+    "filename": "inicio-mar.jpg",
+    "path": "/images/inicio-mar.jpg",
+    "bytes": 144547,
+    "sha256": "3afa40d777552791f606a07fe78e4fccd52b85e1990ebc273768c4412807e0b8",
+    "dimensions": [
+      1070,
+      600
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/inicio-mar.jpg.asset.json"
+  },
+  {
+    "filename": "inicio-nado-submarino.jpg",
+    "path": "/images/inicio-nado-submarino.jpg",
+    "bytes": 436679,
+    "sha256": "59c561583426ce99660b7efcb89a600a5d10cea74da665323f816cd4c138eb60",
+    "dimensions": [
+      1600,
+      1200
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/inicio-nado-submarino.jpg.asset.json"
+  },
+  {
+    "filename": "costa-mar-del-plata.png",
+    "path": "/images/costa-mar-del-plata.png",
+    "bytes": 2453729,
+    "sha256": "27f2872993317effa4795a3652d1879f0e62dfb97b1f7193514ab4b85e9245aa",
+    "dimensions": [
+      2160,
+      720
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/mar-del-plata.png.asset.json"
+  },
+  {
+    "filename": "mdq-abrazo-agua.jpg",
+    "path": "/images/mdq-abrazo-agua.jpg",
+    "bytes": 165368,
+    "sha256": "bb79ca7d74fc6022d80625e834dce4818df2091559a9be23b357d62889611592",
+    "dimensions": [
+      1114,
+      635
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mdq-abrazo-agua.jpg.asset.json"
+  },
+  {
+    "filename": "mdq-banner-abrazo.jpg",
+    "path": "/images/mdq-banner-abrazo.jpg",
+    "bytes": 165368,
+    "sha256": "bb79ca7d74fc6022d80625e834dce4818df2091559a9be23b357d62889611592",
+    "dimensions": [
+      1114,
+      635
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mdq-banner-abrazo.jpg.asset.json"
+  },
+  {
+    "filename": "mdq-comunidad-playa.jpg",
+    "path": "/images/mdq-comunidad-playa.jpg",
+    "bytes": 294044,
+    "sha256": "2809b512083f7ec019322dee5579ce565ba0389de2141c145167cc7aa6c261bb",
+    "dimensions": [
+      1920,
+      1280
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mdq-comunidad-playa.jpg.asset.json"
+  },
+  {
+    "filename": "mdq-entrenamiento-mar.jpg",
+    "path": "/images/mdq-entrenamiento-mar.jpg",
+    "bytes": 166639,
+    "sha256": "0d05eb5919203c2f12cf3b191218ac4cf364a7fa83ca52ffc0497d479e3ccd52",
+    "dimensions": [
+      1132,
+      643
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mdq-entrenamiento-mar.jpg.asset.json"
+  },
+  {
+    "filename": "mdq-nado-grupal.jpg",
+    "path": "/images/mdq-nado-grupal.jpg",
+    "bytes": 199963,
+    "sha256": "b9dc28a12de7097cf51f9d9e11dfbb92e1a4272598676107a13db59f168efef7",
+    "dimensions": [
+      1125,
+      624
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mdq-nado-grupal.jpg.asset.json"
+  },
+  {
+    "filename": "mercadito-costa-panoramica.png",
+    "path": "/images/mercadito-costa-panoramica.png",
+    "bytes": 2239315,
+    "sha256": "2398685564c187b63a16b7f2d3669e170d3978fc48202e99b3ff5032b48dc393",
+    "dimensions": [
+      2160,
+      720
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/mercadito-costa-panoramica.png.asset.json"
+  },
+  {
+    "filename": "mercadito-mar.jpg",
+    "path": "/images/mercadito-mar.jpg",
+    "bytes": 82554,
+    "sha256": "6edce092a3edaf706fac3b15d205899c4ae0356309541f581174ca9f40e9972d",
+    "dimensions": [
+      557,
+      306
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mercadito-mar.jpg.asset.json"
+  },
+  {
+    "filename": "mercadito-olas.jpg",
+    "path": "/images/mercadito-olas.jpg",
+    "bytes": 2252,
+    "sha256": "13ca2b9f3813aa77add708560d1765b1c0880098f82fe6696fe9e294b1115108",
+    "dimensions": [
+      85,
+      72
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/mercadito-olas.jpg.asset.json"
+  },
+  {
+    "filename": "piluso-sin-distintivo.png",
+    "path": "/images/piluso-sin-distintivo.png",
+    "bytes": 159540,
+    "sha256": "d00b5fd09f74021a7853a355b556ddaa5664a5afb9d5bcc36de3d58143d5ad1b",
+    "dimensions": [
+      451,
+      232
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/piluso-sin-distintivo.png.asset.json"
+  },
+  {
+    "filename": "piluso.jpg",
+    "path": "/images/piluso.jpg",
+    "bytes": 45178,
+    "sha256": "9e146d432f23c53670cfe097f07caccac349ea0a6ad6fc7e7a396b5fe80a345a",
+    "dimensions": [
+      451,
+      232
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/piluso.jpg.asset.json"
+  },
+  {
+    "filename": "remera-sin-distintivo.png",
+    "path": "/images/remera-sin-distintivo.png",
+    "bytes": 193209,
+    "sha256": "6f8ed06cec1cd4d2d310de3359b01dd9daee01fcf08e9d4adeb397ea96bab467",
+    "dimensions": [
+      451,
+      248
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/remera-sin-distintivo.png.asset.json"
+  },
+  {
+    "filename": "remera.jpg",
+    "path": "/images/remera.jpg",
+    "bytes": 56189,
+    "sha256": "a8bc66d31da64feea36cd6fd43b76c49288a5263cff37f27f385b50f10b1508e",
+    "dimensions": [
+      451,
+      248
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/remera.jpg.asset.json"
+  },
+  {
+    "filename": "atardecer-costero.png",
+    "path": "/images/atardecer-costero.png",
+    "bytes": 2349400,
+    "sha256": "69a0c26e10a5174bec5f44f35d6dbcc08cb5e1af3bcc61844970891d1bc91162",
+    "dimensions": [
+      2160,
+      720
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/sunset.png.asset.json"
+  },
+  {
+    "filename": "verano-caleta-abrazo.jpg",
+    "path": "/images/verano-caleta-abrazo.jpg",
+    "bytes": 165368,
+    "sha256": "bb79ca7d74fc6022d80625e834dce4818df2091559a9be23b357d62889611592",
+    "dimensions": [
+      1114,
+      635
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-caleta-abrazo.jpg.asset.json"
+  },
+  {
+    "filename": "verano-caleta-nadadores-olas.jpeg",
+    "path": "/images/verano-caleta-nadadores-olas.jpeg",
+    "bytes": 65199,
+    "sha256": "42e017705b18862e957e71c59aba8288f65fda1c9e2de2d19d88e15bc2f774d4",
+    "dimensions": [
+      1196,
+      673
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-caleta-nadadores-olas.jpeg.asset.json"
+  },
+  {
+    "filename": "verano-caleta.jpeg",
+    "path": "/images/verano-caleta.jpeg",
+    "bytes": 90096,
+    "sha256": "11bffb092181ddb9457ddd96e307999a4100913eb32f21976546545a1cd1de3d",
+    "dimensions": [
+      1196,
+      673
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-caleta.jpeg.asset.json"
+  },
+  {
+    "filename": "verano-grupo-boyas.jpeg",
+    "path": "/images/verano-grupo-boyas.jpeg",
+    "bytes": 84342,
+    "sha256": "421e671caca5af1fb9ff82ffcc5851a066a35f6cb131178e8d0a3e85a7e628f2",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-grupo-boyas.jpeg.asset.json"
+  },
+  {
+    "filename": "verano-nado.jpg",
+    "path": "/images/verano-nado.jpg",
+    "bytes": 137295,
+    "sha256": "33a3f82effe9ea7ba290b34832e04190bdd2ef49a2b11ea3c0ac860a4e3f340d",
+    "dimensions": [
+      1113,
+      624
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-nado.jpg.asset.json"
+  },
+  {
+    "filename": "verano-olas.jpeg",
+    "path": "/images/verano-olas.jpeg",
+    "bytes": 65199,
+    "sha256": "42e017705b18862e957e71c59aba8288f65fda1c9e2de2d19d88e15bc2f774d4",
+    "dimensions": [
+      1196,
+      673
+    ],
+    "format": "JPEG",
+    "archive": ".lovable/asset-archive/verano-olas.jpeg.asset.json"
+  }
+]

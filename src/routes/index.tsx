@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState, type CSSProperties } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ChevronLeft, ChevronRight, Instagram } from "lucide-react";
-import homeSea from "../assets/inicio-mar.jpg.asset.json";
-import homeUnderwater from "../assets/inicio-nado-submarino.jpg.asset.json";
-import instagramCoast from "../assets/sunset.png.asset.json";
-import instagramSummer from "../assets/verano-grupo-boyas.jpeg.asset.json";
-import instagramBrazil from "../assets/angra-grupo.jpg.asset.json";
-import instagramMdq from "../assets/dos-nadadoras-en-el-mar.jpg.asset.json";
+const homeSea = { url: "/images/inicio-mar.jpg" };
+const homeUnderwater = { url: "/images/inicio-nado-submarino.jpg" };
+const instagramCoast = { url: "/images/atardecer-costero.png" };
+const instagramSummer = { url: "/images/verano-grupo-boyas.jpeg" };
+const instagramBrazil = { url: "/images/angra-grupo.jpg" };
+const instagramMdq = { url: "/images/dos-nadadoras-en-el-mar.jpg" };
 import { proposals } from "../components/proposals";
 import { ContactStrip, instagramUrl } from "../components/site-shell";
 
