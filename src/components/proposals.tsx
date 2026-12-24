@@ -17,7 +17,7 @@ export const adventureDetails: Record<string, { title: string; subtitle?: string
     </>,
   },
   "travesias-mdq": {
-    title: "MAR DEL PLATA | Trips de Aguas Abiertas",
+    title: "MAR DEL PLATA | Trips de aguas abiertas",
     subtitle: "Vos traés el grupo. Nosotros hacemos que la experiencia suceda",
     description: "Trips de aguas abiertas en Mar del Plata durante todo el año para grupos, con operativos de seguridad, entrenamientos guiados, alojamiento y logística.",
     content: <>
