@@ -53,7 +53,7 @@ function About() {
               Creemos que el mar se disfruta mucho más cuando se comparte.
             </p>
             <p>
-              💙 Nuestra esencia se apoya en dos pilares: hacer comunidad y
+              🌊 Nuestra esencia se apoya en dos pilares: hacer comunidad y
               cuidarnos en cada experiencia. Porque en A la Deriva nadamos
               juntos, disfrutamos juntos y, sobre todo, nos cuidamos.
             </p>
