@@ -14,7 +14,7 @@ function sourceFiles(directory: string): string[] {
 
 describe("Imágenes portables para Vercel", () => {
   it("conserva todos los archivos recuperados, sus nombres exactos y bytes originales", () => {
-    expect(manifest).toHaveLength(38);
+    expect(manifest).toHaveLength(39);
     const filenames = readdirSync(join(root, "public/images"));
     for (const image of manifest) {
       expect(filenames).toContain(image.filename);

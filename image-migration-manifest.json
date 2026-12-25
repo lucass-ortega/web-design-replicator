@@ -453,5 +453,16 @@
       1280
     ],
     "format": "JPEG"
+  },
+  {
+    "filename": "mercadito-remera-panoramica.jpg",
+    "path": "/images/mercadito-remera-panoramica.jpg",
+    "bytes": 263190,
+    "sha256": "80092dd4c135d9647ad6ceef6e34ee954bd10cbfac31a5466b80105ca41f193a",
+    "dimensions": [
+      4600,
+      920
+    ],
+    "format": "JPEG"
   }
 ]
