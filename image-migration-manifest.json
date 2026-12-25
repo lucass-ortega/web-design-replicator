@@ -464,5 +464,17 @@
       920
     ],
     "format": "JPEG"
+  },
+  {
+    "filename": "mercadito-paisaje-extendido.png",
+    "path": "/images/mercadito-paisaje-extendido.png",
+    "bytes": 5517607,
+    "sha256": "01aa559948804057324768aeb5a6f38a3ae083bfbf4e654cff644c278da9b5b7",
+    "dimensions": [
+      3840,
+      1024
+    ],
+    "format": "PNG",
+    "archive": ".lovable/asset-archive/mercadito-paisaje-extendido.png.asset.json"
   }
 ]

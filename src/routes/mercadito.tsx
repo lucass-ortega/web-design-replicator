@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { WhatsAppIcon, whatsappUrl } from "../components/site-shell";
 import { ArrowRight } from "lucide-react";
 const sea = { url: "/images/mercadito-remera-profundo-sueno.jpeg" };
+const seaWide = { url: "/images/mercadito-paisaje-extendido.png" };
 const remera = { url: "/images/remera-sin-distintivo.png" };
 const buzo = { url: "/images/buzo-sin-distintivo.png" };
 const piluso = { url: "/images/piluso-sin-distintivo.png" };
@@ -35,7 +36,7 @@ function ProductContact({ name }: { name: string }) {
 function Market() {
   return <main className="market-page">
     <section className="market-hero">
-      <picture><img className="market-hero-photo" src={sea.url} width={960} height={1280} fetchPriority="high" alt="Persona de espaldas con la remera Profundo como un sueño, sentada en la playa frente al mar" /></picture>
+      <picture><source media="(min-width: 761px)" srcSet={seaWide.url} width={3840} height={1024} /><img className="market-hero-photo" src={sea.url} width={960} height={1280} fetchPriority="high" alt="Persona de espaldas con la remera Profundo como un sueño, sentada en la playa frente al mar" /></picture>
       <div className="market-hero-wash" />
       <div className="page-width market-hero-copy">
         <h1>PROFUNDO COMO UN SUEÑO</h1><div className="paint-stroke" />
