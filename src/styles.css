@@ -308,8 +308,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .about-photo img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: var(--button-shadow); }
 .market-page { --market-surface: oklch(0.955 0.015 220); --market-sky: oklch(0.94 0.026 230); --market-sand: oklch(0.97 0.023 65); padding-top: var(--header-height); }
 .market-hero { position: relative; isolation: isolate; min-height: 460px; display: flex; align-items: center; background: var(--market-sky); overflow: hidden; }
-.market-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% center; }
-.market-hero-wash { position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--market-sky) 98%, transparent) 0%, color-mix(in oklab, var(--market-sky) 88%, transparent) 35%, color-mix(in oklab, var(--market-sky) 35%, transparent) 58%, transparent 78%); }
+.market-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: right center; }
+.market-hero-wash { position: absolute; top: 0; bottom: 0; right: 0; aspect-ratio: 3.1 / 4; background: linear-gradient(90deg, var(--market-sky) 0%, var(--market-sky) 4%, color-mix(in oklab, var(--market-sky) 72%, transparent) 16%, color-mix(in oklab, var(--market-sky) 30%, transparent) 30%, transparent 46%); }
 .market-hero-copy { position: relative; padding: 38px 0; color: var(--ocean-deep); }
 .market-hero h1 { max-width: 530px; font-size: clamp(46px, 4.6vw, 64px); font-weight: 850; letter-spacing: -2px; line-height: 1.02; margin: 0; text-wrap: balance; }
 .market-hero .paint-stroke { margin: 14px 0; }
