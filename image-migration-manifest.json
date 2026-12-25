@@ -442,5 +442,16 @@
     ],
     "format": "JPEG",
     "archive": ".lovable/asset-archive/verano-olas.jpeg.asset.json"
+  },
+  {
+    "filename": "mercadito-remera-profundo-sueno.jpeg",
+    "path": "/images/mercadito-remera-profundo-sueno.jpeg",
+    "bytes": 176162,
+    "sha256": "95b66d8d33287374e37becf62f74cf592aaa5145dd253435c7549d4178f545da",
+    "dimensions": [
+      960,
+      1280
+    ],
+    "format": "JPEG"
   }
 ]
