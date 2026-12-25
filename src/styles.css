@@ -308,8 +308,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
 .about-photo img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: var(--button-shadow); }
 .market-page { --market-surface: oklch(0.955 0.015 220); --market-sky: oklch(0.94 0.026 230); --market-sand: oklch(0.97 0.023 65); padding-top: var(--header-height); }
 .market-hero { position: relative; isolation: isolate; min-height: 460px; display: flex; align-items: center; background: var(--market-sky); overflow: hidden; }
-.market-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: right center; }
-.market-hero-wash { position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--market-sky) 96%, transparent), color-mix(in oklab, var(--market-sky) 88%, transparent) 30%, color-mix(in oklab, var(--market-sky) 55%, transparent) 44%, transparent 62%); }
+.market-hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 62%; }
+.market-hero-wash { position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in oklab, var(--market-sky) 98%, transparent) 0%, color-mix(in oklab, var(--market-sky) 88%, transparent) 35%, color-mix(in oklab, var(--market-sky) 35%, transparent) 58%, transparent 78%); }
 .market-hero-copy { position: relative; padding: 38px 0; color: var(--ocean-deep); }
 .market-hero h1 { max-width: 530px; font-size: clamp(46px, 4.6vw, 64px); font-weight: 850; letter-spacing: -2px; line-height: 1.02; margin: 0; text-wrap: balance; }
 .market-hero .paint-stroke { margin: 14px 0; }
@@ -342,8 +342,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--sea-glow); outl
  .market-product-info { flex-wrap: wrap; } .market-product-button { font-size: 11px; }
 }
 @media (max-width: 760px) {
- .market-hero { min-height: 660px; align-items: flex-start; } .market-hero-photo { height: clamp(230px, 72vw, 300px); top: auto; bottom: 0; object-fit: cover; object-position: center 68%; }
- .market-hero-wash { background: linear-gradient(180deg, var(--market-sky) calc(100% - clamp(230px, 72vw, 300px)), transparent calc(100% - clamp(230px, 72vw, 300px) + 90px)); }
+ .market-hero { min-height: 660px; align-items: flex-start; } .market-hero-photo { object-position: center 68%; }
+ .market-hero-wash { background: linear-gradient(180deg, color-mix(in oklab, var(--market-sky) 98%, transparent) 0%, color-mix(in oklab, var(--market-sky) 88%, transparent) 35%, color-mix(in oklab, var(--market-sky) 35%, transparent) 58%, transparent 78%); }
  .market-hero-copy { padding: 30px 0 calc(clamp(230px, 72vw, 300px) + 30px); } .market-hero h1 { max-width: 100%; font-size: clamp(38px, 9.8vw, 52px); letter-spacing: -1.3px; }
  .market-intro { max-width: 100%; font-size: 15px; line-height: 1.5; margin: 16px 0 20px; } .market-hero .pill-button { font-size: 12px; padding: 10px 16px; }
  .market-benefits { grid-template-columns: 1fr; gap: 14px; margin-top: -14px; padding: 20px 24px; }
